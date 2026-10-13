@@ -172,7 +172,7 @@ final class Custcc_Transfer {
 				foreach ( $clean['activities'] as $slug => $row ) {
 					$given = is_array( $values['activities'][ $slug ] ?? null ) ? $values['activities'][ $slug ] : array();
 
-					foreach ( array( 'data', 'retention' ) as $key ) {
+					foreach ( array( 'data', 'other', 'retention' ) as $key ) {
 						if ( ! isset( $given[ $key ] ) ) {
 							unset( $clean['activities'][ $slug ][ $key ] );
 						}

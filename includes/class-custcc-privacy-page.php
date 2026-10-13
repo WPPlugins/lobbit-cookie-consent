@@ -177,6 +177,8 @@ final class Custcc_Privacy_Page {
 			$data[] = $labels[ $key ];
 		}
 
+		$data = array_merge( $data, $answers['other'] );
+
 		$basis = 'newsletter' === $slug ? Custcc_Privacy::newsletter_basis( (string) Custcc_Privacy::all()['newsletter_mode'] ) : $definition['basis'];
 
 		$rows = array(

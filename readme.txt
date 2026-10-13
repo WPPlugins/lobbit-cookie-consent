@@ -4,7 +4,7 @@ Tags: cookie, consent, gdpr, cookie banner, privacy policy
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.7
+Stable tag: 1.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -154,6 +154,9 @@ No. The texts are a prudent starting point. You remain responsible for your poli
 
 == Changelog ==
 
+= 1.8 =
+* Privacy Policy: new "Other data" field for every activity (contact form, quotes, orders and the others), for the data a form asks that is not in the list, such as the city. The items are added to the data listed in the policy, can be exported and imported, and can be translated with WPML and Polylang.
+
 = 1.7 =
 * New choice in the Consent log tab for what happens when the plugin is deleted: keep everything (the default), keep only the consent log, or delete everything. The old "keep the consent log" box becomes "keep only the consent log" when it was ticked, "keep everything" otherwise.
 * When deleting the plugin would delete data, the Plugins screen asks before deactivating or deleting it, also with the bulk actions.
@@ -203,6 +206,9 @@ No. The texts are a prudent starting point. You remain responsible for your poli
 * Banner, consent cookie and consent log.
 
 == Upgrade Notice ==
+
+= 1.8 =
+The Privacy Policy can list data that is not in the proposed list, such as the city.
 
 = 1.7 =
 Deleting the plugin now keeps all its data, unless you choose otherwise in the Consent log tab.

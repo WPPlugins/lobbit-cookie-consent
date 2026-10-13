@@ -273,11 +273,12 @@ final class Custcc_Privacy {
 	}
 
 	/**
-	 * One activity as it goes into the policy: the data chosen and the
-	 * retention typed by the site owner, or the defaults.
+	 * One activity as it goes into the policy: the data chosen, the other
+	 * data typed by the site owner (such as the city asked by a form) and
+	 * the retention, or the defaults.
 	 *
 	 * @param string $slug Activity slug.
-	 * @return array{on: bool, data: string[], retention: string, custom_retention: string}
+	 * @return array{on: bool, data: string[], other: string[], retention: string, custom_retention: string}
 	 */
 	public static function activity( string $slug ): array {
 		$definitions = self::activities();
@@ -289,6 +290,7 @@ final class Custcc_Privacy {
 			return array(
 				'on'               => false,
 				'data'             => array(),
+				'other'            => array(),
 				'retention'        => '',
 				'custom_retention' => '',
 			);
@@ -296,14 +298,29 @@ final class Custcc_Privacy {
 
 		$data   = isset( $saved['data'] ) && is_array( $saved['data'] ) ? array_values( array_intersect( array_keys( self::data_labels() ), $saved['data'] ) ) : $definition['data'];
 		$custom = (string) ( $saved['retention'] ?? '' );
+		$other  = self::other_data( (string) ( $saved['other'] ?? '' ) );
 
 		return array(
 			// The server log is always there.
 			'on'               => self::LOGS === $slug || ! empty( $saved['on'] ),
-			'data'             => $data ? $data : $definition['data'],
+			// Other data alone is a valid answer: the defaults come back only when nothing is given.
+			'data'             => $data || $other ? $data : $definition['data'],
+			'other'            => $other,
 			'retention'        => '' !== $custom ? $custom : $definition['retention'],
 			'custom_retention' => $custom,
 		);
+	}
+
+	/**
+	 * The other data typed by the site owner, one item per line or comma.
+	 *
+	 * @param string $text Text saved in the settings.
+	 * @return string[]
+	 */
+	public static function other_data( string $text ): array {
+		$items = array_map( 'trim', (array) preg_split( '/[\r\n,;]+/', $text ) );
+
+		return array_values( array_unique( array_filter( $items, 'strlen' ) ) );
 	}
 
 	/**
@@ -443,6 +460,12 @@ final class Custcc_Privacy {
 				$row['data'] = array_values( array_intersect( $data, array_map( 'strval', (array) ( $new['data'] ?? array() ) ) ) );
 			} elseif ( isset( $old['data'] ) ) {
 				$row['data'] = (array) $old['data'];
+			}
+
+			if ( isset( $new['other'] ) ) {
+				$row['other'] = implode( "\n", self::other_data( sanitize_textarea_field( (string) $new['other'] ) ) );
+			} elseif ( isset( $old['other'] ) ) {
+				$row['other'] = (string) $old['other'];
 			}
 
 			if ( isset( $new['retention'] ) ) {

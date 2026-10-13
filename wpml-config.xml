@@ -28,10 +28,11 @@
 			<key name="rep" />
 			<key name="dpo_name" />
 		</key>
-		<!-- Privacy Policy answers typed by hand: retention of each activity, country of each recipient, other sources, automated decisions. -->
+		<!-- Privacy Policy answers typed by hand: other data and retention of each activity, country of each recipient, other sources, automated decisions. -->
 		<key name="custcc_privacy">
 			<key name="activities">
 				<key name="*">
+					<key name="other" />
 					<key name="retention" />
 				</key>
 			</key>

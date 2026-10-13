@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Lobbit Cookie Consent 1.6\n"
+"Project-Id-Version: Lobbit Cookie Consent 1.8\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lobbit-cookie-consent\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-13T15:19:32+00:00\n"
+"POT-Creation-Date: 2026-10-13T18:06:16+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: lobbit-cookie-consent\n"
@@ -186,7 +186,7 @@ msgstr ""
 #: admin/class-custcc-admin-cookies.php:318
 #: admin/class-custcc-admin-cookies.php:443
 #: includes/class-custcc-policy.php:159
-#: includes/class-custcc-privacy-page.php:183
+#: includes/class-custcc-privacy-page.php:185
 msgid "Purpose"
 msgstr ""
 
@@ -341,7 +341,7 @@ msgstr ""
 #: admin/class-custcc-admin.php:50
 #: includes/class-custcc-policy.php:46
 #: includes/class-custcc-policy.php:114
-#: includes/class-custcc-privacy-page.php:333
+#: includes/class-custcc-privacy-page.php:335
 #: includes/class-custcc-settings.php:231
 msgid "Cookie Policy"
 msgstr ""
@@ -377,23 +377,23 @@ msgid "The page %s shows the generated policy and is linked to the banner. It fo
 msgstr ""
 
 #: admin/class-custcc-admin-cookies.php:582
-#: admin/class-custcc-admin-privacy.php:576
+#: admin/class-custcc-admin-privacy.php:581
 msgid "View the page"
 msgstr ""
 
 #: admin/class-custcc-admin-cookies.php:583
-#: admin/class-custcc-admin-privacy.php:577
+#: admin/class-custcc-admin-privacy.php:582
 msgid "Edit the page"
 msgstr ""
 
 #: admin/class-custcc-admin-cookies.php:584
-#: admin/class-custcc-admin-privacy.php:578
+#: admin/class-custcc-admin-privacy.php:583
 msgid "Repeat the guided setup"
 msgstr ""
 
 #: admin/class-custcc-admin-cookies.php:604
 #: includes/class-custcc-policy.php:375
-#: includes/class-custcc-privacy-page.php:314
+#: includes/class-custcc-privacy-page.php:316
 #: includes/class-custcc-transfer.php:41
 msgid "Data controller"
 msgstr ""
@@ -642,27 +642,27 @@ msgid "Yes, with standard contractual clauses"
 msgstr ""
 
 #: admin/class-custcc-admin-privacy.php:212
-#: admin/class-custcc-admin-privacy.php:413
+#: admin/class-custcc-admin-privacy.php:418
 msgid "Name of the company"
 msgstr ""
 
 #: admin/class-custcc-admin-privacy.php:215
-#: admin/class-custcc-admin-privacy.php:414
+#: admin/class-custcc-admin-privacy.php:419
 msgid "What it does"
 msgstr ""
 
 #: admin/class-custcc-admin-privacy.php:222
-#: admin/class-custcc-admin-privacy.php:415
+#: admin/class-custcc-admin-privacy.php:420
 msgid "Role"
 msgstr ""
 
 #: admin/class-custcc-admin-privacy.php:229
-#: admin/class-custcc-admin-privacy.php:416
+#: admin/class-custcc-admin-privacy.php:421
 msgid "Country"
 msgstr ""
 
 #: admin/class-custcc-admin-privacy.php:232
-#: admin/class-custcc-admin-privacy.php:417
+#: admin/class-custcc-admin-privacy.php:422
 msgid "Data outside the European Economic Area"
 msgstr ""
 
@@ -675,7 +675,7 @@ msgid "Data and time limits"
 msgstr ""
 
 #: admin/class-custcc-admin-privacy.php:261
-#: includes/class-custcc-privacy-page.php:338
+#: includes/class-custcc-privacy-page.php:340
 msgid "Who receives the data"
 msgstr ""
 
@@ -740,7 +740,7 @@ msgid "Only customers, about products similar to the ones they bought"
 msgstr ""
 
 #: admin/class-custcc-admin-privacy.php:382
-#: admin/class-custcc-admin-privacy.php:521
+#: admin/class-custcc-admin-privacy.php:526
 msgid "Both"
 msgstr ""
 
@@ -753,188 +753,200 @@ msgid "Data used"
 msgstr ""
 
 #: admin/class-custcc-admin-privacy.php:397
-#: includes/class-custcc-privacy-page.php:186
-msgid "Kept for"
+msgid "Other data"
+msgstr ""
+
+#: admin/class-custcc-admin-privacy.php:398
+msgid "For example: city, date of birth"
 msgstr ""
 
 #: admin/class-custcc-admin-privacy.php:399
+msgid "Data the form asks for that is not in the list, one per line or separated by commas. It is added to the list in the policy."
+msgstr ""
+
+#: admin/class-custcc-admin-privacy.php:402
+#: includes/class-custcc-privacy-page.php:188
+msgid "Kept for"
+msgstr ""
+
+#: admin/class-custcc-admin-privacy.php:404
 msgid "Leave empty to use the proposed text, shown in grey."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:408
+#: admin/class-custcc-admin-privacy.php:413
 msgid "The companies and the professionals who see the data because of the service they give you. Almost every site has at least the hosting provider; then come the email or newsletter service, the payment provider, the courier, the accountant, who maintains the site. The policy must name them."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:409
+#: admin/class-custcc-admin-privacy.php:414
 msgid "The role is proposed from what the recipient does: who works on your instructions is a processor (you need a data processing agreement with them), who decides on its own, like a bank, a courier or an accountant, is an independent controller. The companies behind the cookies are already listed in the Cookie Policy: do not repeat them here."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:438
+#: admin/class-custcc-admin-privacy.php:443
 msgid "Add a recipient"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:439
+#: admin/class-custcc-admin-privacy.php:444
 msgid "To remove a recipient, empty its name."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:448
+#: admin/class-custcc-admin-privacy.php:453
 msgid "Who is the site for?"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:451
+#: admin/class-custcc-admin-privacy.php:456
 msgid "Adults only"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:452
+#: admin/class-custcc-admin-privacy.php:457
 msgid "Also minors from the age of 14"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:453
+#: admin/class-custcc-admin-privacy.php:458
 msgid "Also children under 14"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:455
+#: admin/class-custcc-admin-privacy.php:460
 msgid "In Italy a minor can consent alone to online services from the age of 14; below that, the parents decide."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:459
+#: admin/class-custcc-admin-privacy.php:464
 msgid "Health and other sensitive data"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:463
+#: admin/class-custcc-admin-privacy.php:468
 msgid "Visitors might write sensitive data in the forms (a doctor, a psychologist, a lawyer…)"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:465
+#: admin/class-custcc-admin-privacy.php:470
 msgid "The policy asks visitors not to write health data or other sensitive information in the forms. It covers the site only: the data of patients and clients needs its own notice, to be prepared with a lawyer."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:469
-#: admin/class-custcc-admin-privacy.php:472
-#: includes/class-custcc-privacy-page.php:352
+#: admin/class-custcc-admin-privacy.php:474
+#: admin/class-custcc-admin-privacy.php:477
+#: includes/class-custcc-privacy-page.php:354
 msgid "Data received from others"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:473
+#: admin/class-custcc-admin-privacy.php:478
 msgid "Login with a social network or another service"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:474
+#: admin/class-custcc-admin-privacy.php:479
 msgid "Marketplaces or payment providers that send the data of the orders"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:475
+#: admin/class-custcc-admin-privacy.php:480
 msgid "Visitors who give the data of somebody else (a gift, a booking for another person)"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:478
+#: admin/class-custcc-admin-privacy.php:483
 msgid "Other sources: say who gives the data and which data"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:484
+#: admin/class-custcc-admin-privacy.php:489
 msgid "Social plugins and advertising pixels"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:488
+#: admin/class-custcc-admin-privacy.php:493
 msgid "The site uses the Meta Pixel, social buttons or similar tools of other companies"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:491
+#: admin/class-custcc-admin-privacy.php:496
 msgid "Found in the list of the cookies"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:493
+#: admin/class-custcc-admin-privacy.php:498
 msgid "For collecting the data through these tools and sending it to their provider, the site and the provider are joint controllers (Court of Justice of the European Union, Fashion ID case): the policy says so."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:497
-#: includes/class-custcc-privacy-page.php:378
+#: admin/class-custcc-admin-privacy.php:502
+#: includes/class-custcc-privacy-page.php:380
 msgid "Automated decisions"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:501
+#: admin/class-custcc-admin-privacy.php:506
 msgid "A program decides by itself something important for the person (accepting an order, a price, a credit)"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:504
+#: admin/class-custcc-admin-privacy.php:509
 msgid "If so, explain how the decision is taken and what it means for the person"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:507
+#: admin/class-custcc-admin-privacy.php:512
 msgid "Rare on small sites. Without the explanation the answer stays \"no\"."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:517
+#: admin/class-custcc-admin-privacy.php:522
 msgid "How will you tell people when the policy changes in a substantial way?"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:519
+#: admin/class-custcc-admin-privacy.php:524
 msgid "With a notice on the site"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:520
+#: admin/class-custcc-admin-privacy.php:525
 msgid "By email"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:524
+#: admin/class-custcc-admin-privacy.php:529
 msgid "Inviting people to check the page from time to time is not enough. The policy says what you choose here: remember to do it."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:547
+#: admin/class-custcc-admin-privacy.php:552
 #: admin/class-custcc-admin.php:549
 msgid "Privacy Policy page"
 msgstr ""
 
 #. translators: %s: page title
-#: admin/class-custcc-admin-privacy.php:553
+#: admin/class-custcc-admin-privacy.php:558
 #, php-format
 msgid "The answers go into the page %s, at the same address."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:562
+#: admin/class-custcc-admin-privacy.php:567
 msgid "Update the Privacy Policy page"
 msgstr ""
 
 #. translators: 1: page title, 2: date
-#: admin/class-custcc-admin-privacy.php:569
+#: admin/class-custcc-admin-privacy.php:574
 #, php-format
 msgid "The page %1$s shows the generated policy: it follows your answers by itself. Answers last changed on %2$s."
 msgstr ""
 
 #. translators: %s: page title
-#: admin/class-custcc-admin-privacy.php:586
+#: admin/class-custcc-admin-privacy.php:591
 #, php-format
 msgid "WordPress already has the privacy page %s. You can put the generated text in it and publish it, or create a new page and leave that one as it is."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:592
+#: admin/class-custcc-admin-privacy.php:597
 msgid "The plugin creates a published page called \"Privacy Policy\" with the generated text."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:595
+#: admin/class-custcc-admin-privacy.php:600
 msgid "Save the data controller and answer the questions first."
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:604
+#: admin/class-custcc-admin-privacy.php:609
 msgid "Put the generated text in the existing page"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:609
+#: admin/class-custcc-admin-privacy.php:614
 msgid "The current text of the page is replaced by the generated one. WordPress keeps the old text in the revisions of the page. Continue?"
 msgstr ""
 
-#: admin/class-custcc-admin-privacy.php:615
+#: admin/class-custcc-admin-privacy.php:620
 msgid "Create the Privacy Policy page"
 msgstr ""
 
 #. translators: 1: block name, 2: shortcode
-#: admin/class-custcc-admin-privacy.php:622
+#: admin/class-custcc-admin-privacy.php:627
 #, php-format
 msgid "The page becomes the privacy page of WordPress and gets a link in the banner and in the Cookie Policy. In any other page you can use the %1$s block or the shortcode %2$s."
 msgstr ""
 
 #. translators: %s: link to the Privacy Policy
-#: admin/class-custcc-admin-privacy.php:623
+#: admin/class-custcc-admin-privacy.php:628
 #: admin/class-custcc-admin.php:51
 #: includes/class-custcc-policy.php:382
 #: includes/class-custcc-privacy-page.php:43
@@ -1100,7 +1112,7 @@ msgid "Integrations"
 msgstr ""
 
 #: admin/class-custcc-admin.php:48
-#: includes/class-custcc-privacy-page.php:328
+#: includes/class-custcc-privacy-page.php:330
 msgid "Cookies"
 msgstr ""
 
@@ -2323,7 +2335,7 @@ msgid "To be able to demonstrate the consent (article 7(1) GDPR) the site keeps 
 msgstr ""
 
 #: includes/class-custcc-policy.php:420
-#: includes/class-custcc-privacy-page.php:387
+#: includes/class-custcc-privacy-page.php:389
 msgid "Your rights"
 msgstr ""
 
@@ -2334,7 +2346,7 @@ msgid "You can ask the controller for access to your personal data, for its rect
 msgstr ""
 
 #: includes/class-custcc-policy.php:426
-#: includes/class-custcc-privacy-page.php:408
+#: includes/class-custcc-privacy-page.php:410
 msgid "If you believe that your data is processed against the law, you can lodge a complaint with the data protection authority of the country where you live or work (in Italy the Garante per la protezione dei dati personali, www.garanteprivacy.it) or go to court."
 msgstr ""
 
@@ -2360,212 +2372,212 @@ msgstr ""
 msgid "Fill in the data controller and answer the questions first."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:184
+#: includes/class-custcc-privacy-page.php:186
 msgid "Data"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:185
+#: includes/class-custcc-privacy-page.php:187
 msgid "Legal basis"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:187
+#: includes/class-custcc-privacy-page.php:189
 msgid "Is the data required?"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:212
+#: includes/class-custcc-privacy-page.php:214
 msgid "it processes the data on behalf of the controller, under a contract (processor, article 28 GDPR)"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:213
+#: includes/class-custcc-privacy-page.php:215
 msgid "it uses the data under its own responsibility, as an independent controller"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:214
+#: includes/class-custcc-privacy-page.php:216
 msgid "it decides together with the controller how the data is used (joint controller, article 26 GDPR)"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:217
+#: includes/class-custcc-privacy-page.php:219
 msgid "Inside the organization of the controller, the data is handled only by the people who need it for their work, who are bound to confidentiality. The data is not sold and is not made public, apart from the comments and the reviews you choose to publish."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:220
+#: includes/class-custcc-privacy-page.php:222
 msgid "The data is not given to other companies, unless the law requires it, for example at the request of a public authority."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:223
+#: includes/class-custcc-privacy-page.php:225
 msgid "The data is given to these recipients, each only for what its service needs:"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:238
+#: includes/class-custcc-privacy-page.php:240
 msgid "The data is transferred outside the European Economic Area, to a country the European Commission found adequate (article 45 GDPR)."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:242
+#: includes/class-custcc-privacy-page.php:244
 msgid "The data is transferred to the United States: the recipient states that it is certified under the EU-U.S. Data Privacy Framework, which the European Commission found adequate with its decision of 10 July 2023 (article 45 GDPR)."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:246
+#: includes/class-custcc-privacy-page.php:248
 msgid "The data is transferred outside the European Economic Area on the basis of the standard contractual clauses approved by the European Commission (article 46(2)(c) GDPR)."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:254
+#: includes/class-custcc-privacy-page.php:256
 msgid "The data can also be given to public authorities when the law requires it."
 msgstr ""
 
 #. translators: %s: email address
-#: includes/class-custcc-privacy-page.php:258
+#: includes/class-custcc-privacy-page.php:260
 #, php-format
 msgid "You can ask for a copy of the safeguards for the transfers outside the European Economic Area by writing to %s."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:260
+#: includes/class-custcc-privacy-page.php:262
 msgid "The controller does not transfer the data outside the European Economic Area."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:288
+#: includes/class-custcc-privacy-page.php:290
 msgid "Lobbit Cookie Consent: the Privacy Policy is not shown yet. Fill in the data controller and answer the questions in the plugin settings."
 msgstr ""
 
 #. translators: 1: site name, 2: site address
-#: includes/class-custcc-privacy-page.php:308
+#: includes/class-custcc-privacy-page.php:310
 #, php-format
 msgid "This page explains how %1$s (%2$s) uses the personal data of the people who visit the site or get in touch through it. It gives the information required by articles 13 and 14 of Regulation (EU) 2016/679 (GDPR)."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:317
+#: includes/class-custcc-privacy-page.php:319
 msgid "What data is used, why and for how long"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:318
+#: includes/class-custcc-privacy-page.php:320
 msgid "Each use of the data has its own purpose, its own legal basis and its own time limit. When the time is over the data is deleted or made anonymous, unless a law requires to keep it longer or it is needed to defend a right in court."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:325
+#: includes/class-custcc-privacy-page.php:327
 msgid "Please do not write data about your health or other sensitive information in the forms of the site: it is not needed for a first contact."
 msgstr ""
 
 #. translators: %s: link to the Cookie Policy
-#: includes/class-custcc-privacy-page.php:333
+#: includes/class-custcc-privacy-page.php:335
 #, php-format
 msgid "The site uses cookies and similar tools. Which ones, what for and how to accept or refuse them is explained in the %s."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:335
+#: includes/class-custcc-privacy-page.php:337
 msgid "The site uses only the cookies needed to make it work, which require no consent."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:342
+#: includes/class-custcc-privacy-page.php:344
 msgid "The site uses social plugins or advertising tools of other companies, listed in the Cookie Policy. For collecting the data through these tools and sending it to the company that provides them, the controller and that company are joint controllers (article 26 GDPR); what the company does with the data afterwards is under its own responsibility, as described in its privacy policy."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:347
+#: includes/class-custcc-privacy-page.php:349
 msgid "the social network or the service you use to log in: name, email address and profile picture, as far as you allow it there;"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:348
+#: includes/class-custcc-privacy-page.php:350
 msgid "the marketplaces and the payment providers through which you buy: the data of the order and the confirmation of the payment;"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:349
+#: includes/class-custcc-privacy-page.php:351
 msgid "other people who give your data to the site, for example who orders a gift to be delivered to you: name, address and contact details."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:353
+#: includes/class-custcc-privacy-page.php:355
 msgid "Besides the data you give directly, the controller receives data from:"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:365
+#: includes/class-custcc-privacy-page.php:367
 msgid "If you give the site the data of another person, make sure that person knows and agrees."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:368
+#: includes/class-custcc-privacy-page.php:370
 msgid "Minors"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:371
+#: includes/class-custcc-privacy-page.php:373
 msgid "The site can be used from the age of 14, the age from which in Italy a minor can consent alone to online services (article 2-quinquies of the Privacy Code). The controller does not knowingly collect data of younger children."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:373
+#: includes/class-custcc-privacy-page.php:375
 msgid "The site is also meant for children under 14. For them, where consent is needed it must be given or authorized by who holds parental responsibility (in Italy, article 2-quinquies of the Privacy Code); parents can write to the controller to see, correct or delete the data of their children."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:375
+#: includes/class-custcc-privacy-page.php:377
 msgid "The site and its services are meant for adults. The controller does not knowingly collect data of minors; who believes that a minor sent personal data can write to the controller to have it deleted."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:382
+#: includes/class-custcc-privacy-page.php:384
 msgid "You can ask for a person to look at the decision, give your point of view and contest it (article 22 GDPR)."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:384
+#: includes/class-custcc-privacy-page.php:386
 msgid "The controller takes no decision based only on automated processing, profiling included, that produces legal effects on you or affects you in a similar way."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:388
+#: includes/class-custcc-privacy-page.php:390
 msgid "You can ask the controller at any time:"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:393
+#: includes/class-custcc-privacy-page.php:395
 msgid "whether it holds data about you, and a copy of it (access, article 15 GDPR);"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:394
+#: includes/class-custcc-privacy-page.php:396
 msgid "to correct wrong data or complete it (rectification, article 16);"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:395
+#: includes/class-custcc-privacy-page.php:397
 msgid "to delete the data, in the cases the law provides (erasure, article 17);"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:396
+#: includes/class-custcc-privacy-page.php:398
 msgid "to stop using the data while a request of yours is being checked (restriction, article 18);"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:397
+#: includes/class-custcc-privacy-page.php:399
 msgid "to receive the data you gave in a common format, or to have it sent to another controller, when the processing is based on consent or on a contract (portability, article 20)."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:404
+#: includes/class-custcc-privacy-page.php:406
 msgid "Right to object."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:404
+#: includes/class-custcc-privacy-page.php:406
 msgid "You can object at any time to the uses based on the legitimate interest of the controller, for reasons related to your situation, and always, without giving a reason, to the use of your data for direct marketing (article 21 GDPR)."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:405
+#: includes/class-custcc-privacy-page.php:407
 msgid "Withdrawing consent."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:405
+#: includes/class-custcc-privacy-page.php:407
 msgid "Where the use of the data is based on your consent you can withdraw it at any time, as easily as you gave it. What was done before the withdrawal stays lawful."
 msgstr ""
 
 #. translators: %s: email address
-#: includes/class-custcc-privacy-page.php:407
+#: includes/class-custcc-privacy-page.php:409
 #, php-format
 msgid "To exercise your rights write to %s. The answer is free and comes within one month; for complex or numerous requests the term can be extended by two more months, and you are told so within the first month."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:410
+#: includes/class-custcc-privacy-page.php:412
 msgid "Changes to this policy"
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:413
+#: includes/class-custcc-privacy-page.php:415
 msgid "When the way the data is used changes in a substantial way, the change is announced with a notice on the site before it applies."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:414
+#: includes/class-custcc-privacy-page.php:416
 msgid "When the way the data is used changes in a substantial way, the change is announced by email, before it applies, to the people whose address the controller holds."
 msgstr ""
 
-#: includes/class-custcc-privacy-page.php:415
+#: includes/class-custcc-privacy-page.php:417
 msgid "When the way the data is used changes in a substantial way, the change is announced before it applies, with a notice on the site and by email to the people whose address the controller holds."
 msgstr ""
 
 #. translators: %s: date
-#: includes/class-custcc-privacy-page.php:422
+#: includes/class-custcc-privacy-page.php:424
 #, php-format
 msgid "Last updated on %s."
 msgstr ""
@@ -2892,11 +2904,11 @@ msgstr ""
 msgid "Other"
 msgstr ""
 
-#: includes/class-custcc-privacy.php:381
+#: includes/class-custcc-privacy.php:398
 msgid "comments are open in the WordPress settings"
 msgstr ""
 
-#: includes/class-custcc-privacy.php:385
+#: includes/class-custcc-privacy.php:402
 msgid "registration is open in the WordPress settings"
 msgstr ""
 
