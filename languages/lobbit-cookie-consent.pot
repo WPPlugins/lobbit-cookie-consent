@@ -9,15 +9,15 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-12T22:03:03+00:00\n"
+"POT-Creation-Date: 2026-10-13T15:19:32+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: lobbit-cookie-consent\n"
 
 #. Plugin Name of the plugin
 #: lobbit-cookie-consent.php
-#: admin/class-custcc-admin.php:175
-#: admin/class-custcc-admin.php:309
+#: admin/class-custcc-admin.php:176
+#: admin/class-custcc-admin.php:364
 msgid "Lobbit Cookie Consent"
 msgstr ""
 
@@ -44,8 +44,8 @@ msgstr ""
 #: admin/class-custcc-admin-cookies.php:48
 #: admin/class-custcc-admin-privacy.php:45
 #: admin/class-custcc-admin-tools.php:46
-#: admin/class-custcc-admin.php:253
-#: admin/class-custcc-admin.php:275
+#: admin/class-custcc-admin.php:308
+#: admin/class-custcc-admin.php:330
 msgid "You are not allowed to do this."
 msgstr ""
 
@@ -104,7 +104,7 @@ msgid "Server"
 msgstr ""
 
 #: admin/class-custcc-admin-cookies.php:218
-#: admin/class-custcc-admin.php:1023
+#: admin/class-custcc-admin.php:1078
 msgid "Browser"
 msgstr ""
 
@@ -179,7 +179,7 @@ msgstr ""
 
 #: admin/class-custcc-admin-cookies.php:317
 #: admin/class-custcc-admin-cookies.php:431
-#: admin/class-custcc-admin.php:1122
+#: admin/class-custcc-admin.php:1178
 msgid "Category"
 msgstr ""
 
@@ -338,11 +338,11 @@ msgstr ""
 
 #. translators: %s: link to the Cookie Policy
 #: admin/class-custcc-admin-cookies.php:521
-#: admin/class-custcc-admin.php:49
+#: admin/class-custcc-admin.php:50
 #: includes/class-custcc-policy.php:46
 #: includes/class-custcc-policy.php:114
 #: includes/class-custcc-privacy-page.php:333
-#: includes/class-custcc-settings.php:207
+#: includes/class-custcc-settings.php:231
 msgid "Cookie Policy"
 msgstr ""
 
@@ -366,7 +366,7 @@ msgid "Open the Banner tab"
 msgstr ""
 
 #: admin/class-custcc-admin-cookies.php:571
-#: admin/class-custcc-admin.php:477
+#: admin/class-custcc-admin.php:532
 msgid "Cookie Policy page"
 msgstr ""
 
@@ -399,7 +399,7 @@ msgid "Data controller"
 msgstr ""
 
 #: admin/class-custcc-admin-cookies.php:606
-#: admin/class-custcc-admin.php:1024
+#: admin/class-custcc-admin.php:1079
 #: admin/class-custcc-log-table.php:58
 msgid "Page"
 msgstr ""
@@ -478,16 +478,16 @@ msgid "Create the Cookie Policy page"
 msgstr ""
 
 #: admin/class-custcc-admin-cookies.php:753
-#: admin/class-custcc-admin.php:552
-#: admin/class-custcc-admin.php:1020
-#: admin/class-custcc-admin.php:1046
+#: admin/class-custcc-admin.php:607
+#: admin/class-custcc-admin.php:1075
+#: admin/class-custcc-admin.php:1101
 #: admin/class-custcc-log-table.php:55
 msgid "Policy version"
 msgstr ""
 
 #. translators: 1: version number, 2: date
 #: admin/class-custcc-admin-cookies.php:758
-#: admin/class-custcc-admin.php:558
+#: admin/class-custcc-admin.php:613
 #, php-format
 msgid "Version %1$s, published on %2$s."
 msgstr ""
@@ -881,7 +881,7 @@ msgid "Inviting people to check the page from time to time is not enough. The po
 msgstr ""
 
 #: admin/class-custcc-admin-privacy.php:547
-#: admin/class-custcc-admin.php:494
+#: admin/class-custcc-admin.php:549
 msgid "Privacy Policy page"
 msgstr ""
 
@@ -935,11 +935,11 @@ msgstr ""
 
 #. translators: %s: link to the Privacy Policy
 #: admin/class-custcc-admin-privacy.php:623
-#: admin/class-custcc-admin.php:50
+#: admin/class-custcc-admin.php:51
 #: includes/class-custcc-policy.php:382
 #: includes/class-custcc-privacy-page.php:43
 #: includes/class-custcc-privacy-page.php:142
-#: includes/class-custcc-settings.php:208
+#: includes/class-custcc-settings.php:232
 msgid "Privacy Policy"
 msgstr ""
 
@@ -1089,710 +1089,762 @@ msgstr ""
 msgid "Removed"
 msgstr ""
 
-#: admin/class-custcc-admin.php:45
-#: admin/class-custcc-admin.php:450
+#: admin/class-custcc-admin.php:46
+#: admin/class-custcc-admin.php:505
 #: includes/class-custcc-consent-log.php:85
 msgid "Banner"
 msgstr ""
 
-#: admin/class-custcc-admin.php:46
+#: admin/class-custcc-admin.php:47
 msgid "Integrations"
 msgstr ""
 
-#: admin/class-custcc-admin.php:47
+#: admin/class-custcc-admin.php:48
 #: includes/class-custcc-privacy-page.php:328
 msgid "Cookies"
 msgstr ""
 
-#: admin/class-custcc-admin.php:48
+#: admin/class-custcc-admin.php:49
 msgid "Controller"
 msgstr ""
 
-#: admin/class-custcc-admin.php:51
+#: admin/class-custcc-admin.php:52
 msgid "Consent log"
 msgstr ""
 
-#: admin/class-custcc-admin.php:52
+#: admin/class-custcc-admin.php:53
 msgid "Tools"
 msgstr ""
 
-#: admin/class-custcc-admin.php:53
+#: admin/class-custcc-admin.php:54
 msgid "About"
 msgstr ""
 
-#: admin/class-custcc-admin.php:90
+#: admin/class-custcc-admin.php:91
 msgid "Above, on desktop"
 msgstr ""
 
-#: admin/class-custcc-admin.php:91
+#: admin/class-custcc-admin.php:92
 msgid "Below, on desktop"
 msgstr ""
 
-#: admin/class-custcc-admin.php:92
+#: admin/class-custcc-admin.php:93
 msgid "Above, on phones"
 msgstr ""
 
-#: admin/class-custcc-admin.php:93
+#: admin/class-custcc-admin.php:94
 msgid "Below, on phones"
 msgstr ""
 
-#: admin/class-custcc-admin.php:97
+#: admin/class-custcc-admin.php:98
 msgid "Space around the policy pages"
 msgstr ""
 
-#: admin/class-custcc-admin.php:98
+#: admin/class-custcc-admin.php:99
 msgid "Extra space between the header of the site and the title of the policy, and between the end of the text and the footer, for themes that put the content right against them. It applies to both the Cookie Policy and the Privacy Policy page; 0 adds nothing."
 msgstr ""
 
-#: admin/class-custcc-admin.php:111
+#: admin/class-custcc-admin.php:112
 msgid "Phones are the screens up to 767px wide. The space is inside the frame of the policy, so the theme cannot cancel it."
 msgstr ""
 
-#: admin/class-custcc-admin.php:112
+#: admin/class-custcc-admin.php:113
 msgid "Save the space"
 msgstr ""
 
-#: admin/class-custcc-admin.php:124
+#: admin/class-custcc-admin.php:125
 msgid "The plugin prints the title of the page itself, in line with the text, and hides the one the theme adds: it works also with themes that do not let the page title be turned off. To change the title, rename the page."
 msgstr ""
 
-#: admin/class-custcc-admin.php:176
+#: admin/class-custcc-admin.php:177
 msgid "Cookie Consent"
 msgstr ""
 
-#: admin/class-custcc-admin.php:193
+#: admin/class-custcc-admin.php:194
 msgid "Settings"
 msgstr ""
 
+#: admin/class-custcc-admin.php:208
+msgid "Keep everything"
+msgstr ""
+
+#: admin/class-custcc-admin.php:209
+msgid "Settings, cookie list, policy answers and consent log stay in the database: installing the plugin again brings everything back."
+msgstr ""
+
+#: admin/class-custcc-admin.php:212
+msgid "Keep only the consent log"
+msgstr ""
+
+#: admin/class-custcc-admin.php:213
+msgid "The proof of the consents collected stays; settings, cookie list and policy answers are deleted."
+msgstr ""
+
+#: admin/class-custcc-admin.php:216
+msgid "Delete everything"
+msgstr ""
+
+#: admin/class-custcc-admin.php:217
+msgid "Settings, cookie list, policy answers and consent log are deleted and cannot be recovered. The policy pages stay."
+msgstr ""
+
+#: admin/class-custcc-admin.php:236
+msgid "Lobbit Cookie Consent is set to delete everything when it is deleted: settings, cookie list, policy answers and the consent log, which is the proof of the consents you collected. They cannot be recovered."
+msgstr ""
+
+#: admin/class-custcc-admin.php:238
+msgid "Lobbit Cookie Consent is set to keep only the consent log when it is deleted: settings, cookie list and policy answers will be lost."
+msgstr ""
+
+#: admin/class-custcc-admin.php:247
+msgid "Deactivating deletes nothing yet, the data goes when the plugin is deleted. To keep it, choose \"Keep everything\" in Cookie Consent > Consent log."
+msgstr ""
+
+#: admin/class-custcc-admin.php:247
+msgid "Deactivate anyway?"
+msgstr ""
+
+#: admin/class-custcc-admin.php:248
+msgid "To keep it, cancel and choose \"Keep everything\" in Cookie Consent > Consent log."
+msgstr ""
+
+#: admin/class-custcc-admin.php:248
+msgid "Delete anyway?"
+msgstr ""
+
 #. translators: %s: names of the cache plugins, such as "WP Super Cache"
-#: admin/class-custcc-admin.php:360
+#: admin/class-custcc-admin.php:415
 #, php-format
 msgid "Page cache cleared (%s): visitors see the change right away."
 msgstr ""
 
-#: admin/class-custcc-admin.php:390
+#: admin/class-custcc-admin.php:445
 msgid "always shown."
 msgstr ""
 
-#: admin/class-custcc-admin.php:392
+#: admin/class-custcc-admin.php:447
 msgid "not shown, the site does not use it."
 msgstr ""
 
-#: admin/class-custcc-admin.php:394
+#: admin/class-custcc-admin.php:449
 msgid "shown, added with the custcc_categories_in_use filter."
 msgstr ""
 
 #. translators: %s: list of services, scripts or cookie names
-#: admin/class-custcc-admin.php:398
+#: admin/class-custcc-admin.php:453
 #, php-format
 msgid "shown, used by %s."
 msgstr ""
 
-#: admin/class-custcc-admin.php:406
+#: admin/class-custcc-admin.php:461
 msgid "An optional category appears in the banner only when the site uses it: Google Analytics 4, Google Tag Manager or Meta Pixel in the Integrations tab, custom scripts of that category, or cookies of that category in the Cookies tab."
 msgstr ""
 
-#: admin/class-custcc-admin.php:419
-#: admin/class-custcc-admin.php:600
+#: admin/class-custcc-admin.php:474
+#: admin/class-custcc-admin.php:655
 msgid "Bottom right"
 msgstr ""
 
-#: admin/class-custcc-admin.php:420
-#: admin/class-custcc-admin.php:599
+#: admin/class-custcc-admin.php:475
+#: admin/class-custcc-admin.php:654
 msgid "Bottom left"
 msgstr ""
 
-#: admin/class-custcc-admin.php:421
+#: admin/class-custcc-admin.php:476
 msgid "Bottom center"
 msgstr ""
 
-#: admin/class-custcc-admin.php:425
+#: admin/class-custcc-admin.php:480
 msgid "Title"
 msgstr ""
 
-#: admin/class-custcc-admin.php:426
+#: admin/class-custcc-admin.php:481
 msgid "Message"
 msgstr ""
 
-#: admin/class-custcc-admin.php:427
+#: admin/class-custcc-admin.php:482
 msgid "\"Accept all\" button"
 msgstr ""
 
-#: admin/class-custcc-admin.php:428
+#: admin/class-custcc-admin.php:483
 msgid "\"Reject\" button"
 msgstr ""
 
-#: admin/class-custcc-admin.php:429
+#: admin/class-custcc-admin.php:484
 msgid "\"Customize\" button"
 msgstr ""
 
-#: admin/class-custcc-admin.php:430
+#: admin/class-custcc-admin.php:485
 msgid "\"Save choices\" button"
 msgstr ""
 
-#: admin/class-custcc-admin.php:431
+#: admin/class-custcc-admin.php:486
 msgid "Cookie Policy link"
 msgstr ""
 
-#: admin/class-custcc-admin.php:432
+#: admin/class-custcc-admin.php:487
 msgid "Privacy Policy link"
 msgstr ""
 
-#: admin/class-custcc-admin.php:433
+#: admin/class-custcc-admin.php:488
 msgid "\"Cookie preferences\" link"
 msgstr ""
 
-#: admin/class-custcc-admin.php:437
+#: admin/class-custcc-admin.php:492
 msgid "Background"
 msgstr ""
 
-#: admin/class-custcc-admin.php:438
+#: admin/class-custcc-admin.php:493
 msgid "Text"
 msgstr ""
 
-#: admin/class-custcc-admin.php:439
+#: admin/class-custcc-admin.php:494
 msgid "Buttons"
 msgstr ""
 
-#: admin/class-custcc-admin.php:440
+#: admin/class-custcc-admin.php:495
 msgid "Button text"
 msgstr ""
 
-#: admin/class-custcc-admin.php:447
+#: admin/class-custcc-admin.php:502
 msgid "Display"
 msgstr ""
 
-#: admin/class-custcc-admin.php:454
+#: admin/class-custcc-admin.php:509
 msgid "Show the banner"
 msgstr ""
 
-#: admin/class-custcc-admin.php:456
+#: admin/class-custcc-admin.php:511
 msgid "Turn it off only if the site uses technical cookies alone: they need no consent, so nothing is shown and nothing is logged."
 msgstr ""
 
-#: admin/class-custcc-admin.php:460
+#: admin/class-custcc-admin.php:515
 msgid "Categories in the banner"
 msgstr ""
 
-#: admin/class-custcc-admin.php:466
+#: admin/class-custcc-admin.php:521
 msgid "Position on desktop"
 msgstr ""
 
-#: admin/class-custcc-admin.php:473
+#: admin/class-custcc-admin.php:528
 msgid "On phones the banner always takes the full width at the bottom."
 msgstr ""
 
-#: admin/class-custcc-admin.php:485
-#: admin/class-custcc-admin.php:502
+#: admin/class-custcc-admin.php:540
+#: admin/class-custcc-admin.php:557
 msgid "— No link —"
 msgstr ""
 
-#: admin/class-custcc-admin.php:490
+#: admin/class-custcc-admin.php:545
 msgid "The banner links to this page. The Cookie Policy tab can create it for you: leave \"No link\" here and follow the guided setup there. A page written by hand turns the guided setup off, and it is strongly discouraged: only the plugin knows which cookies the site really sets, technical ones included."
 msgstr ""
 
-#: admin/class-custcc-admin.php:507
+#: admin/class-custcc-admin.php:562
 msgid "The banner links to this page too, next to the Cookie Policy. The Privacy Policy tab can create it for you: leave \"No link\" here and follow the guided setup there. A page written by hand turns the guided setup off."
 msgstr ""
 
-#: admin/class-custcc-admin.php:512
+#: admin/class-custcc-admin.php:567
 msgid "Texts"
 msgstr ""
 
-#: admin/class-custcc-admin.php:513
+#: admin/class-custcc-admin.php:568
 msgid "Leave a field empty to use the default text, shown in the language of the site."
 msgstr ""
 
-#: admin/class-custcc-admin.php:529
+#: admin/class-custcc-admin.php:584
 msgid "Colors"
 msgstr ""
 
-#: admin/class-custcc-admin.php:530
+#: admin/class-custcc-admin.php:585
 msgid "\"Accept all\" and \"Reject\" always share the same colors and size: neither choice is pushed. Keep a strong contrast between text and background."
 msgstr ""
 
-#: admin/class-custcc-admin.php:541
+#: admin/class-custcc-admin.php:596
 msgid "Consent"
 msgstr ""
 
-#: admin/class-custcc-admin.php:544
+#: admin/class-custcc-admin.php:599
 msgid "The choice lasts"
 msgstr ""
 
-#: admin/class-custcc-admin.php:547
+#: admin/class-custcc-admin.php:602
 msgid "days"
 msgstr ""
 
-#: admin/class-custcc-admin.php:548
+#: admin/class-custcc-admin.php:603
 msgid "After this time the banner asks again. The Italian Garante asks not to repeat the question before 6 months."
 msgstr ""
 
-#: admin/class-custcc-admin.php:566
+#: admin/class-custcc-admin.php:621
 msgid "Raise the version when saving"
 msgstr ""
 
-#: admin/class-custcc-admin.php:568
+#: admin/class-custcc-admin.php:623
 msgid "A choice is valid only for the version it was given for. The plugin proposes a new version by itself when the cookies of the site change in a way that needs a new consent; raise it by hand only for other changes to the policy."
 msgstr ""
 
-#: admin/class-custcc-admin.php:573
+#: admin/class-custcc-admin.php:628
 msgid "Way back to the preferences"
 msgstr ""
 
-#: admin/class-custcc-admin.php:574
+#: admin/class-custcc-admin.php:629
 msgid "Visitors must be able to change or withdraw their choice at any time, so one of the two is always on."
 msgstr ""
 
-#: admin/class-custcc-admin.php:577
-#: admin/class-custcc-admin.php:580
+#: admin/class-custcc-admin.php:632
+#: admin/class-custcc-admin.php:635
 msgid "Shown as"
 msgstr ""
 
-#: admin/class-custcc-admin.php:583
+#: admin/class-custcc-admin.php:638
 msgid "Floating icon"
 msgstr ""
 
-#: admin/class-custcc-admin.php:585
+#: admin/class-custcc-admin.php:640
 msgid "A small round button with the cookie mark, in the colors of the banner. It appears after the visitor has made a choice and reopens the panel."
 msgstr ""
 
-#: admin/class-custcc-admin.php:589
+#: admin/class-custcc-admin.php:644
 msgid "Link in the footer"
 msgstr ""
 
-#: admin/class-custcc-admin.php:591
+#: admin/class-custcc-admin.php:646
 msgid "The plugin prints the \"Cookie preferences\" link at the end of every page."
 msgstr ""
 
-#: admin/class-custcc-admin.php:596
+#: admin/class-custcc-admin.php:651
 msgid "Icon position"
 msgstr ""
 
-#: admin/class-custcc-admin.php:605
+#: admin/class-custcc-admin.php:660
 msgid "Icon distance from the bottom"
 msgstr ""
 
-#: admin/class-custcc-admin.php:607
+#: admin/class-custcc-admin.php:662
 msgid "On desktop"
 msgstr ""
 
-#: admin/class-custcc-admin.php:611
+#: admin/class-custcc-admin.php:666
 msgid "On phones"
 msgstr ""
 
-#: admin/class-custcc-admin.php:614
+#: admin/class-custcc-admin.php:669
 msgid "Extra space under the icon, for example to keep it above a chat button or a fixed bar. 0 leaves it in the corner. Phones are the screens up to 600px wide."
 msgstr ""
 
-#: admin/class-custcc-admin.php:618
+#: admin/class-custcc-admin.php:673
 msgid "Other fixed elements"
 msgstr ""
 
-#: admin/class-custcc-admin.php:622
+#: admin/class-custcc-admin.php:677
 msgid "Move the icon above the fixed elements it would cover"
 msgstr ""
 
-#: admin/class-custcc-admin.php:624
+#: admin/class-custcc-admin.php:679
 msgid "When a bar, a chat button or another element fixed to the screen is in the same spot, the icon goes right above it by itself. The distance set here is added before the check."
 msgstr ""
 
-#: admin/class-custcc-admin.php:628
+#: admin/class-custcc-admin.php:683
 msgid "In both cases you can also place the link by hand, in one of these ways:"
 msgstr ""
 
 #. translators: %s: shortcode
-#: admin/class-custcc-admin.php:634
+#: admin/class-custcc-admin.php:689
 #, php-format
 msgid "the shortcode %s, in any text, widget or Elementor shortcode widget;"
 msgstr ""
 
 #. translators: %s: link address
-#: admin/class-custcc-admin.php:643
+#: admin/class-custcc-admin.php:698
 #, php-format
 msgid "a custom link with the address %s, in Appearance → Menus or in any button or link."
 msgstr ""
 
-#: admin/class-custcc-admin.php:665
+#: admin/class-custcc-admin.php:720
 msgid "Basic (recommended)"
 msgstr ""
 
-#: admin/class-custcc-admin.php:666
+#: admin/class-custcc-admin.php:721
 msgid "Nothing is downloaded from Google before consent."
 msgstr ""
 
-#: admin/class-custcc-admin.php:669
+#: admin/class-custcc-admin.php:724
 msgid "Advanced"
 msgstr ""
 
-#: admin/class-custcc-admin.php:670
+#: admin/class-custcc-admin.php:725
 msgid "The Google library is loaded on every page with everything denied. Without consent it sets no cookies, but it sends Google anonymous signals used to estimate the missing visits. Check with your lawyer before using it."
 msgstr ""
 
-#: admin/class-custcc-admin.php:677
+#: admin/class-custcc-admin.php:732
 msgid "Google Analytics 4 and Google Tag Manager are both on. If the container also holds a GA4 tag, every visit is counted twice: keep only one of the two."
 msgstr ""
 
-#: admin/class-custcc-admin.php:685
+#: admin/class-custcc-admin.php:740
 msgid "Each service is loaded only when the visitor allows its category. Leave an ID empty to keep the service off. The cookies of a connected service are added to the Cookies tab by themselves."
 msgstr ""
 
-#: admin/class-custcc-admin.php:687
+#: admin/class-custcc-admin.php:742
 msgid "Google"
 msgstr ""
 
-#: admin/class-custcc-admin.php:690
+#: admin/class-custcc-admin.php:745
 msgid "Google Analytics 4"
 msgstr ""
 
-#: admin/class-custcc-admin.php:693
+#: admin/class-custcc-admin.php:748
 msgid "Measurement ID. Category: Statistics. The Analytics cookies last 13 months instead of 2 years."
 msgstr ""
 
-#: admin/class-custcc-admin.php:697
+#: admin/class-custcc-admin.php:752
 msgid "Google Tag Manager"
 msgstr ""
 
 #. translators: %s: name of a dataLayer event
-#: admin/class-custcc-admin.php:704
+#: admin/class-custcc-admin.php:759
 #, php-format
 msgid "Container ID. The container is loaded after the first consent, to Statistics or to Marketing; its tags receive the Consent Mode state and the %s event at every choice."
 msgstr ""
 
-#: admin/class-custcc-admin.php:712
-#: admin/class-custcc-admin.php:715
+#: admin/class-custcc-admin.php:767
+#: admin/class-custcc-admin.php:770
 msgid "Consent Mode v2"
 msgstr ""
 
-#: admin/class-custcc-admin.php:728
+#: admin/class-custcc-admin.php:783
 msgid "Advertising features"
 msgstr ""
 
-#: admin/class-custcc-admin.php:732
+#: admin/class-custcc-admin.php:787
 msgid "Google Signals"
 msgstr ""
 
-#: admin/class-custcc-admin.php:734
+#: admin/class-custcc-admin.php:789
 msgid "Lets Analytics join the visits with the Google accounts of the visitors. Off by default."
 msgstr ""
 
-#: admin/class-custcc-admin.php:738
+#: admin/class-custcc-admin.php:793
 msgid "Personalized ads"
 msgstr ""
 
-#: admin/class-custcc-admin.php:740
+#: admin/class-custcc-admin.php:795
 msgid "With consent to Marketing, lets Google use the data for remarketing and ad personalization. Off by default: ads are measured but not personalized."
 msgstr ""
 
-#: admin/class-custcc-admin.php:745
+#: admin/class-custcc-admin.php:800
 msgid "Meta"
 msgstr ""
 
-#: admin/class-custcc-admin.php:748
+#: admin/class-custcc-admin.php:803
 msgid "Meta Pixel"
 msgstr ""
 
-#: admin/class-custcc-admin.php:751
+#: admin/class-custcc-admin.php:806
 msgid "Pixel ID. Category: Marketing. Loaded only after consent."
 msgstr ""
 
-#: admin/class-custcc-admin.php:756
+#: admin/class-custcc-admin.php:811
 msgid "Custom scripts"
 msgstr ""
 
-#: admin/class-custcc-admin.php:757
+#: admin/class-custcc-admin.php:812
 msgid "Paste here the code of any other service, with its script tags. It stays inert in the page and runs only after consent to its category."
 msgstr ""
 
-#: admin/class-custcc-admin.php:759
+#: admin/class-custcc-admin.php:814
 msgid "Your user cannot save unfiltered HTML, so the code can only be read here."
 msgstr ""
 
-#: admin/class-custcc-admin.php:770
+#: admin/class-custcc-admin.php:825
 msgid "Cookies to delete when this category is withdrawn"
 msgstr ""
 
 #. translators: 1: example of a cookie name pattern, 2: list of cookie names
-#: admin/class-custcc-admin.php:777
+#: admin/class-custcc-admin.php:832
 #, php-format
 msgid "One name per line; %1$s matches every name with that beginning. Already included: %2$s, and the cookies of this category listed in the Cookies tab."
 msgstr ""
 
-#: admin/class-custcc-admin.php:788
+#: admin/class-custcc-admin.php:843
 msgid "Scripts added by the theme or by other plugins"
 msgstr ""
 
-#: admin/class-custcc-admin.php:789
+#: admin/class-custcc-admin.php:844
 msgid "Any script can be kept blocked until consent: change its type and say which category it belongs to. The address goes in data-src instead of src."
 msgstr ""
 
 #. translators: %s: name of a PHP filter
-#: admin/class-custcc-admin.php:796
+#: admin/class-custcc-admin.php:851
 #, php-format
 msgid "For scripts enqueued by WordPress, developers can use the %s filter with the script handle and its category."
 msgstr ""
 
-#: admin/class-custcc-admin.php:817
+#: admin/class-custcc-admin.php:872
 msgid "Site"
 msgstr ""
 
-#: admin/class-custcc-admin.php:821
+#: admin/class-custcc-admin.php:876
 msgid "Theme"
 msgstr ""
 
-#: admin/class-custcc-admin.php:822
+#: admin/class-custcc-admin.php:877
 msgid "Site language"
 msgstr ""
 
-#: admin/class-custcc-admin.php:823
+#: admin/class-custcc-admin.php:878
 msgid "Active plugins"
 msgstr ""
 
-#: admin/class-custcc-admin.php:873
+#: admin/class-custcc-admin.php:928
 msgid "The plugin"
 msgstr ""
 
 #. translators: %s: version number
-#: admin/class-custcc-admin.php:878
+#: admin/class-custcc-admin.php:933
 #, php-format
 msgid "Lobbit Cookie Consent, version %s."
 msgstr ""
 
-#: admin/class-custcc-admin.php:883
+#: admin/class-custcc-admin.php:938
 msgid "A small cookie banner with a consent log, the scan of the cookies of the site and the Cookie Policy page generated from them, built around the GDPR and the guidelines of the Italian Garante."
 msgstr ""
 
-#: admin/class-custcc-admin.php:884
+#: admin/class-custcc-admin.php:939
 msgid "The page of the plugin explains what it does, with pictures, and tells what is coming next."
 msgstr ""
 
-#: admin/class-custcc-admin.php:885
+#: admin/class-custcc-admin.php:940
 msgid "Open the page of the plugin"
 msgstr ""
 
-#: admin/class-custcc-admin.php:889
+#: admin/class-custcc-admin.php:944
 msgid "The developer"
 msgstr ""
 
-#: admin/class-custcc-admin.php:890
+#: admin/class-custcc-admin.php:945
 msgid "Lobbit Cookie Consent is designed and developed by Antonio Morlino, web developer."
 msgstr ""
 
-#: admin/class-custcc-admin.php:891
+#: admin/class-custcc-admin.php:946
 msgid "On the site you find the other projects, the services and the contact form."
 msgstr ""
 
-#: admin/class-custcc-admin.php:894
+#: admin/class-custcc-admin.php:949
 msgid "Contacts"
 msgstr ""
 
-#: admin/class-custcc-admin.php:899
+#: admin/class-custcc-admin.php:954
 msgid "Support"
 msgstr ""
 
-#: admin/class-custcc-admin.php:900
+#: admin/class-custcc-admin.php:955
 msgid "Something does not work, or a cookie is missing from the catalog? Write through the contact form of the site and say what you did and what you expected."
 msgstr ""
 
-#: admin/class-custcc-admin.php:901
+#: admin/class-custcc-admin.php:956
 msgid "These lines say which versions the site runs. The button opens the form with them already in the message: you only describe the problem. Nothing is sent until you press Send on the form."
 msgstr ""
 
-#: admin/class-custcc-admin.php:905
+#: admin/class-custcc-admin.php:960
 msgid "Ask for support"
 msgstr ""
 
-#: admin/class-custcc-admin.php:906
+#: admin/class-custcc-admin.php:961
 msgid "Copied"
 msgstr ""
 
-#: admin/class-custcc-admin.php:906
+#: admin/class-custcc-admin.php:961
 msgid "Copy"
 msgstr ""
 
-#: admin/class-custcc-admin.php:908
+#: admin/class-custcc-admin.php:963
 msgid "Support covers how the plugin works. It is not legal advice: for the texts of your policies ask a lawyer."
 msgstr ""
 
-#: admin/class-custcc-admin.php:923
+#: admin/class-custcc-admin.php:978
 msgid "The text is hard to read on the background."
 msgstr ""
 
-#: admin/class-custcc-admin.php:924
+#: admin/class-custcc-admin.php:979
 msgid "The text of the buttons is hard to read on the buttons."
 msgstr ""
 
-#: admin/class-custcc-admin.php:925
+#: admin/class-custcc-admin.php:980
 msgid "The buttons and the checkboxes are hard to tell from the background."
 msgstr ""
 
-#: admin/class-custcc-admin.php:929
+#: admin/class-custcc-admin.php:984
 msgid "Low contrast"
 msgstr ""
 
 #. translators: 1: contrast ratio found, 2: minimum ratio
-#: admin/class-custcc-admin.php:937
+#: admin/class-custcc-admin.php:992
 #, php-format
 msgid "Ratio %1$s, at least %2$s is needed."
 msgstr ""
 
-#: admin/class-custcc-admin.php:945
+#: admin/class-custcc-admin.php:1000
 msgid "Visitors with weak sight or a phone in the sun may not be able to read the banner, and a choice that cannot be read is not a free choice."
 msgstr ""
 
 #. translators: %d: number of deleted rows
-#: admin/class-custcc-admin.php:963
+#: admin/class-custcc-admin.php:1018
 #, php-format
 msgid "Consent log emptied: %d events deleted."
 msgstr ""
 
 #. translators: %s: confirm word
-#: admin/class-custcc-admin.php:976
+#: admin/class-custcc-admin.php:1031
 #, php-format
 msgid "Nothing was deleted: type %s to confirm."
 msgstr ""
 
-#: admin/class-custcc-admin.php:1002
+#: admin/class-custcc-admin.php:1057
 msgid "Back to the consent log"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1005
+#: admin/class-custcc-admin.php:1060
 msgid "Event not found."
 msgstr ""
 
-#: admin/class-custcc-admin.php:1014
+#: admin/class-custcc-admin.php:1069
 msgid "Event ID"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1015
+#: admin/class-custcc-admin.php:1070
 #: admin/class-custcc-log-table.php:56
 msgid "Consent ID"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1016
-#: admin/class-custcc-admin.php:1043
+#: admin/class-custcc-admin.php:1071
+#: admin/class-custcc-admin.php:1098
 #: admin/class-custcc-log-table.php:52
 msgid "Date"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1017
-#: admin/class-custcc-admin.php:1044
-#: admin/class-custcc-admin.php:1113
+#: admin/class-custcc-admin.php:1072
+#: admin/class-custcc-admin.php:1099
+#: admin/class-custcc-admin.php:1169
 #: admin/class-custcc-log-table.php:53
 msgid "Action"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1018
+#: admin/class-custcc-admin.php:1073
 msgid "Made from"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1019
-#: admin/class-custcc-admin.php:1045
+#: admin/class-custcc-admin.php:1074
+#: admin/class-custcc-admin.php:1100
 #: admin/class-custcc-log-table.php:54
 msgid "Categories"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1021
+#: admin/class-custcc-admin.php:1076
 msgid "Version seen by the browser"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1022
+#: admin/class-custcc-admin.php:1077
 #: admin/class-custcc-log-table.php:57
 msgid "IP"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1027
+#: admin/class-custcc-admin.php:1082
 msgid "Consent event"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1039
+#: admin/class-custcc-admin.php:1094
 msgid "History of this consent ID"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1092
+#: admin/class-custcc-admin.php:1148
 msgid "Truncated (last part removed)"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1093
+#: admin/class-custcc-admin.php:1149
 msgid "Hashed (cannot be read back)"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1094
+#: admin/class-custcc-admin.php:1150
 msgid "Not stored"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1101
+#: admin/class-custcc-admin.php:1157
 msgid "Search"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1102
+#: admin/class-custcc-admin.php:1158
 msgid "Consent ID, page, browser, IP"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1105
+#: admin/class-custcc-admin.php:1161
 msgid "From"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1109
+#: admin/class-custcc-admin.php:1165
 msgid "To"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1115
-#: admin/class-custcc-admin.php:1124
+#: admin/class-custcc-admin.php:1171
+#: admin/class-custcc-admin.php:1180
 msgid "All"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1132
+#: admin/class-custcc-admin.php:1188
 msgid "Filter"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1133
+#: admin/class-custcc-admin.php:1189
 msgid "Reset"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1134
+#: admin/class-custcc-admin.php:1190
 msgid "Export CSV"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1141
+#: admin/class-custcc-admin.php:1197
 msgid "Log settings"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1146
+#: admin/class-custcc-admin.php:1202
 msgid "Delete events older than"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1148
+#: admin/class-custcc-admin.php:1204
 msgid "months"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1150
+#: admin/class-custcc-admin.php:1206
 msgid "Checked once a day. Keep the events at least as long as the choice lasts: they are the proof of consent."
 msgstr ""
 
-#: admin/class-custcc-admin.php:1152
+#: admin/class-custcc-admin.php:1208
 #: includes/class-custcc-privacy.php:51
 msgid "IP address"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1162
-msgid "Keep the consent log when the plugin is deleted"
+#: admin/class-custcc-admin.php:1216
+msgid "When the plugin is deleted"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1165
+#: admin/class-custcc-admin.php:1226
+msgid "Deactivating the plugin never deletes anything: the data goes only when the plugin is deleted from the Plugins screen. To update it there is no need to delete it."
+msgstr ""
+
+#: admin/class-custcc-admin.php:1228
 msgid "Save log settings"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1170
-#: admin/class-custcc-admin.php:1187
+#: admin/class-custcc-admin.php:1233
+#: admin/class-custcc-admin.php:1250
 msgid "Empty the log"
 msgstr ""
 
-#: admin/class-custcc-admin.php:1171
+#: admin/class-custcc-admin.php:1234
 msgid "Deletes every event. It cannot be undone: the log is the proof of the consents you collected, export it first."
 msgstr ""
 
 #. translators: %s: confirm word
-#: admin/class-custcc-admin.php:1180
+#: admin/class-custcc-admin.php:1243
 #, php-format
 msgid "Type %s to confirm"
 msgstr ""
@@ -2055,12 +2107,12 @@ msgid "Recognizes the browser for LinkedIn, also for advertising."
 msgstr ""
 
 #: includes/class-custcc-consent-log.php:71
-#: includes/class-custcc-settings.php:203
+#: includes/class-custcc-settings.php:227
 msgid "Accept all"
 msgstr ""
 
 #: includes/class-custcc-consent-log.php:72
-#: includes/class-custcc-settings.php:204
+#: includes/class-custcc-settings.php:228
 msgid "Reject"
 msgstr ""
 
@@ -2860,75 +2912,75 @@ msgstr ""
 msgid "The choice could not be stored."
 msgstr ""
 
-#: includes/class-custcc-settings.php:193
+#: includes/class-custcc-settings.php:217
 msgid "We use technical cookies to make the site work. With your consent we also use statistics and marketing cookies. You can accept, reject or choose by category."
 msgstr ""
 
-#: includes/class-custcc-settings.php:194
+#: includes/class-custcc-settings.php:218
 msgid "We use technical cookies to make the site work. With your consent we also use statistics cookies. You can accept, reject or choose by category."
 msgstr ""
 
-#: includes/class-custcc-settings.php:195
+#: includes/class-custcc-settings.php:219
 msgid "We use technical cookies to make the site work. With your consent we also use marketing cookies. You can accept, reject or choose by category."
 msgstr ""
 
-#: includes/class-custcc-settings.php:196
+#: includes/class-custcc-settings.php:220
 msgid "We use only technical cookies, needed to make the site work."
 msgstr ""
 
-#: includes/class-custcc-settings.php:201
+#: includes/class-custcc-settings.php:225
 msgid "Cookies on this site"
 msgstr ""
 
-#: includes/class-custcc-settings.php:205
+#: includes/class-custcc-settings.php:229
 msgid "Customize"
 msgstr ""
 
-#: includes/class-custcc-settings.php:206
+#: includes/class-custcc-settings.php:230
 msgid "Save choices"
 msgstr ""
 
-#: includes/class-custcc-settings.php:209
+#: includes/class-custcc-settings.php:233
 msgid "Cookie preferences"
 msgstr ""
 
-#: includes/class-custcc-settings.php:249
+#: includes/class-custcc-settings.php:273
 msgid "Necessary"
 msgstr ""
 
-#: includes/class-custcc-settings.php:250
+#: includes/class-custcc-settings.php:274
 msgid "Needed for the site to work and to remember this choice. Always active."
 msgstr ""
 
-#: includes/class-custcc-settings.php:254
+#: includes/class-custcc-settings.php:278
 msgid "Statistics"
 msgstr ""
 
-#: includes/class-custcc-settings.php:255
+#: includes/class-custcc-settings.php:279
 msgid "Help us understand how the site is used, for example which pages are visited."
 msgstr ""
 
-#: includes/class-custcc-settings.php:259
+#: includes/class-custcc-settings.php:283
 msgid "Marketing"
 msgstr ""
 
-#: includes/class-custcc-settings.php:260
+#: includes/class-custcc-settings.php:284
 msgid "Used to show advertising and to measure its results."
 msgstr ""
 
-#: includes/class-custcc-settings.php:303
+#: includes/class-custcc-settings.php:327
 msgid "custom scripts"
 msgstr ""
 
-#: includes/class-custcc-settings.php:489
+#: includes/class-custcc-settings.php:516
 msgid "Google Analytics 4: the measurement ID looks like G-XXXXXXXXXX. It was not saved."
 msgstr ""
 
-#: includes/class-custcc-settings.php:490
+#: includes/class-custcc-settings.php:517
 msgid "Google Tag Manager: the container ID looks like GTM-XXXXXXX. It was not saved."
 msgstr ""
 
-#: includes/class-custcc-settings.php:491
+#: includes/class-custcc-settings.php:518
 msgid "Meta Pixel: the pixel ID is a number. It was not saved."
 msgstr ""
 

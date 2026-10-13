@@ -32,6 +32,12 @@ final class Custcc_Settings {
 	const IP_MODES  = array( 'truncated', 'hash', 'none' );
 
 	/**
+	 * What the plugin leaves behind when it is deleted from the Plugins
+	 * screen: everything, only the consent log, or nothing.
+	 */
+	const ON_DELETE = array( 'keep_all', 'keep_log', 'delete_all' );
+
+	/**
 	 * How the visitor reopens the panel. One of the two is always on: the
 	 * choice must be as easy to withdraw as it was to give.
 	 */
@@ -62,7 +68,7 @@ final class Custcc_Settings {
 			'consent_days'     => 180,
 			'retention_months' => 24,
 			'ip_mode'          => 'truncated',
-			'keep_log'         => false,
+			'on_delete'        => 'keep_all',
 			'recall'           => 'icon',
 			'icon_position'    => 'bottom-left',
 			'icon_offset'      => 0,
@@ -113,6 +119,24 @@ final class Custcc_Settings {
 		$all = self::all();
 
 		return $all[ $key ] ?? null;
+	}
+
+	/**
+	 * What happens to the data when the plugin is deleted. Sites saved
+	 * before 1.7 had a "keep the log" box instead: ticked, it still means
+	 * the log only; unticked was never a choice, so it becomes "keep all".
+	 *
+	 * @return string One of ON_DELETE.
+	 */
+	public static function on_delete(): string {
+		$saved = get_option( self::OPTION, array() );
+		$saved = is_array( $saved ) ? $saved : array();
+
+		if ( isset( $saved['on_delete'] ) && in_array( $saved['on_delete'], self::ON_DELETE, true ) ) {
+			return $saved['on_delete'];
+		}
+
+		return empty( $saved['keep_log'] ) ? 'keep_all' : 'keep_log';
 	}
 
 	/**
@@ -448,6 +472,9 @@ final class Custcc_Settings {
 		$tab   = sanitize_key( $input['_tab'] ?? '' );
 		$whole = '' === $tab;
 
+		// The old "keep the log" box becomes the choice it meant.
+		$clean['on_delete'] = self::on_delete();
+
 		if ( $whole ) {
 			$input = array_merge( self::defaults(), $clean, $input );
 		}
@@ -529,10 +556,10 @@ final class Custcc_Settings {
 		if ( $whole || 'log' === $tab ) {
 			$clean['retention_months'] = min( 120, max( 1, absint( $input['retention_months'] ?? 24 ) ) );
 			$clean['ip_mode']          = in_array( $input['ip_mode'] ?? '', self::IP_MODES, true ) ? $input['ip_mode'] : 'truncated';
-			$clean['keep_log']         = ! empty( $input['keep_log'] );
+			$clean['on_delete']        = in_array( $input['on_delete'] ?? '', self::ON_DELETE, true ) ? $input['on_delete'] : self::on_delete();
 		}
 
-		unset( $clean['_tab'], $clean['bump_version'] );
+		unset( $clean['_tab'], $clean['bump_version'], $clean['keep_log'] );
 
 		return $clean;
 	}

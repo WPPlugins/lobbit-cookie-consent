@@ -33,6 +33,7 @@ final class Custcc_Admin {
 		add_action( 'admin_post_custcc_export_log', array( __CLASS__, 'export_log' ) );
 		add_action( 'admin_post_custcc_purge_log', array( __CLASS__, 'purge_log' ) );
 		add_filter( 'plugin_action_links_' . plugin_basename( CUSTCC_FILE ), array( __CLASS__, 'action_links' ) );
+		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'enqueue_plugins_warning' ) );
 	}
 
 	/**
@@ -193,6 +194,60 @@ final class Custcc_Admin {
 		array_unshift( $links, sprintf( '<a href="%s">%s</a>', esc_url( self::url() ), esc_html__( 'Settings', 'lobbit-cookie-consent' ) ) );
 
 		return $links;
+	}
+
+	/**
+	 * The choices for the data when the plugin is deleted: label and what
+	 * it means.
+	 *
+	 * @return array<string, array{0: string, 1: string}>
+	 */
+	public static function on_delete_choices(): array {
+		return array(
+			'keep_all'   => array(
+				__( 'Keep everything', 'lobbit-cookie-consent' ),
+				__( 'Settings, cookie list, policy answers and consent log stay in the database: installing the plugin again brings everything back.', 'lobbit-cookie-consent' ),
+			),
+			'keep_log'   => array(
+				__( 'Keep only the consent log', 'lobbit-cookie-consent' ),
+				__( 'The proof of the consents collected stays; settings, cookie list and policy answers are deleted.', 'lobbit-cookie-consent' ),
+			),
+			'delete_all' => array(
+				__( 'Delete everything', 'lobbit-cookie-consent' ),
+				__( 'Settings, cookie list, policy answers and consent log are deleted and cannot be recovered. The policy pages stay.', 'lobbit-cookie-consent' ),
+			),
+		);
+	}
+
+	/**
+	 * On the Plugins screen, when deleting the plugin would delete data,
+	 * asks before deactivating or deleting it.
+	 *
+	 * @param string $hook Current admin page.
+	 */
+	public static function enqueue_plugins_warning( string $hook ): void {
+		$on_delete = Custcc_Settings::on_delete();
+
+		if ( 'plugins.php' !== $hook || 'keep_all' === $on_delete || ! current_user_can( 'activate_plugins' ) ) {
+			return;
+		}
+
+		if ( 'delete_all' === $on_delete ) {
+			$message = __( 'Lobbit Cookie Consent is set to delete everything when it is deleted: settings, cookie list, policy answers and the consent log, which is the proof of the consents you collected. They cannot be recovered.', 'lobbit-cookie-consent' );
+		} else {
+			$message = __( 'Lobbit Cookie Consent is set to keep only the consent log when it is deleted: settings, cookie list and policy answers will be lost.', 'lobbit-cookie-consent' );
+		}
+
+		wp_enqueue_script( 'custcc-plugins', CUSTCC_URL . 'assets/js/plugins.js', array(), Custcc_Banner::asset_version( 'assets/js/plugins.js' ), true );
+		wp_localize_script(
+			'custcc-plugins',
+			'custccPlugins',
+			array(
+				'plugin'     => plugin_basename( CUSTCC_FILE ),
+				'deactivate' => $message . "\n\n" . __( 'Deactivating deletes nothing yet, the data goes when the plugin is deleted. To keep it, choose "Keep everything" in Cookie Consent > Consent log.', 'lobbit-cookie-consent' ) . "\n\n" . __( 'Deactivate anyway?', 'lobbit-cookie-consent' ),
+				'delete'     => $message . "\n\n" . __( 'To keep it, cancel and choose "Keep everything" in Cookie Consent > Consent log.', 'lobbit-cookie-consent' ) . "\n\n" . __( 'Delete anyway?', 'lobbit-cookie-consent' ),
+			)
+		);
 	}
 
 	/**
@@ -592,7 +647,7 @@ final class Custcc_Admin {
 						</fieldset>
 					</td>
 				</tr>
-				<tr>
+				<tr class="custcc-icon-row"<?php echo 'footer' === $settings['recall'] ? ' hidden' : ''; ?>>
 					<th scope="row"><label for="custcc-icon-position"><?php esc_html_e( 'Icon position', 'lobbit-cookie-consent' ); ?></label></th>
 					<td>
 						<select id="custcc-icon-position" name="<?php echo esc_attr( self::name( 'icon_position' ) ); ?>">
@@ -601,7 +656,7 @@ final class Custcc_Admin {
 						</select>
 					</td>
 				</tr>
-				<tr>
+				<tr class="custcc-icon-row"<?php echo 'footer' === $settings['recall'] ? ' hidden' : ''; ?>>
 					<th scope="row"><?php esc_html_e( 'Icon distance from the bottom', 'lobbit-cookie-consent' ); ?></th>
 					<td>
 						<label for="custcc-icon-offset"><?php esc_html_e( 'On desktop', 'lobbit-cookie-consent' ); ?></label>
@@ -614,7 +669,7 @@ final class Custcc_Admin {
 						<p class="description"><?php esc_html_e( 'Extra space under the icon, for example to keep it above a chat button or a fixed bar. 0 leaves it in the corner. Phones are the screens up to 600px wide.', 'lobbit-cookie-consent' ); ?></p>
 					</td>
 				</tr>
-				<tr>
+				<tr class="custcc-icon-row"<?php echo 'footer' === $settings['recall'] ? ' hidden' : ''; ?>>
 					<th scope="row"><?php esc_html_e( 'Other fixed elements', 'lobbit-cookie-consent' ); ?></th>
 					<td>
 						<label>
@@ -1068,9 +1123,10 @@ final class Custcc_Admin {
 	private static function render_log_list(): void {
 		require_once CUSTCC_DIR . 'admin/class-custcc-log-table.php';
 
-		$filters  = self::log_filters();
-		$settings = Custcc_Settings::all();
-		$table    = new Custcc_Log_Table( $filters );
+		$filters   = self::log_filters();
+		$settings  = Custcc_Settings::all();
+		$on_delete = Custcc_Settings::on_delete();
+		$table     = new Custcc_Log_Table( $filters );
 		$table->prepare_items();
 
 		$export_url = wp_nonce_url(
@@ -1156,12 +1212,19 @@ final class Custcc_Admin {
 							<?php endforeach; ?>
 						</select>
 					</p>
-					<p>
-						<label>
-							<input type="checkbox" name="<?php echo esc_attr( self::name( 'keep_log' ) ); ?>" value="1" <?php checked( $settings['keep_log'] ); ?>>
-							<?php esc_html_e( 'Keep the consent log when the plugin is deleted', 'lobbit-cookie-consent' ); ?>
-						</label>
-					</p>
+					<fieldset class="custcc-on-delete">
+						<legend><?php esc_html_e( 'When the plugin is deleted', 'lobbit-cookie-consent' ); ?></legend>
+						<?php foreach ( self::on_delete_choices() as $value => $choice ) : ?>
+							<p>
+								<label>
+									<input type="radio" name="<?php echo esc_attr( self::name( 'on_delete' ) ); ?>" value="<?php echo esc_attr( $value ); ?>" <?php checked( $on_delete, $value ); ?>>
+									<strong><?php echo esc_html( $choice[0] ); ?></strong>
+								</label>
+								<br><span class="description"><?php echo esc_html( $choice[1] ); ?></span>
+							</p>
+						<?php endforeach; ?>
+						<p class="description"><?php esc_html_e( 'Deactivating the plugin never deletes anything: the data goes only when the plugin is deleted from the Plugins screen. To update it there is no need to delete it.', 'lobbit-cookie-consent' ); ?></p>
+					</fieldset>
 					<?php submit_button( __( 'Save log settings', 'lobbit-cookie-consent' ), 'primary', 'submit', false ); ?>
 				</form>
 			</div>

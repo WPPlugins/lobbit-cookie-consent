@@ -75,6 +75,18 @@
 	border-color: #d63638;
 }
 
+.custcc-on-delete {
+	margin: 16px 0;
+}
+
+.custcc-on-delete legend {
+	font-weight: 600;
+}
+
+.custcc-on-delete p {
+	margin: 8px 0;
+}
+
 .custcc-detail th {
 	width: 220px;
 	font-weight: 600;

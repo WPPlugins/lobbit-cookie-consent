@@ -204,6 +204,20 @@
 		} );
 	}
 
+	// Banner tab: the icon settings are shown only when the icon is the way
+	// back to the preferences.
+	var recalls = document.querySelectorAll( 'input[type="radio"][name$="[recall]"]' );
+
+	Array.prototype.forEach.call( recalls, function ( radio ) {
+		radio.addEventListener( 'change', function () {
+			var footer = 'footer' === radio.value && radio.checked;
+
+			Array.prototype.forEach.call( document.querySelectorAll( '.custcc-icon-row' ), function ( row ) {
+				row.hidden = footer;
+			} );
+		} );
+	} );
+
 	// About tab: the Copy button puts the environment lines on the clipboard.
 	// The Clipboard API needs a secure context (HTTPS or localhost); on a plain
 	// HTTP admin the text is selected and copied the old way.

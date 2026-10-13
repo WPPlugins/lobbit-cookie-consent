@@ -4,7 +4,7 @@ Tags: cookie, consent, gdpr, cookie banner, privacy policy
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.6
+Stable tag: 1.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -26,6 +26,7 @@ Lobbit Cookie Consent is a cookie banner with a consent log, built around the GD
 
 * Every choice is recorded with date, categories, policy version and a consent ID.
 * Search, filters, CSV export and automatic deletion after the retention period.
+* You choose what stays when the plugin is deleted: everything (the default), only the consent log, or nothing. When something would be deleted, the Plugins screen asks before deactivating or deleting it.
 * The IP address is truncated by default.
 
 **Integrations**
@@ -153,6 +154,11 @@ No. The texts are a prudent starting point. You remain responsible for your poli
 
 == Changelog ==
 
+= 1.7 =
+* New choice in the Consent log tab for what happens when the plugin is deleted: keep everything (the default), keep only the consent log, or delete everything. The old "keep the consent log" box becomes "keep only the consent log" when it was ticked, "keep everything" otherwise.
+* When deleting the plugin would delete data, the Plugins screen asks before deactivating or deleting it, also with the bulk actions.
+* Banner tab: the icon settings are hidden when the link in the footer is chosen.
+
 = 1.6 =
 * About tab: the "Ask for support" button opens the contact form of the developer already filled in with the site details (site address; plugin, WordPress and PHP versions; theme; language; number of active plugins), in Italian for an Italian dashboard and in English otherwise. Nothing is sent until the form is submitted. New Copy button for the same lines.
 
@@ -197,6 +203,9 @@ No. The texts are a prudent starting point. You remain responsible for your poli
 * Banner, consent cookie and consent log.
 
 == Upgrade Notice ==
+
+= 1.7 =
+Deleting the plugin now keeps all its data, unless you choose otherwise in the Consent log tab.
 
 = 1.6 =
 The support button fills in the contact form with the site details.
