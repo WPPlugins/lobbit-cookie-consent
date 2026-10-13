@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	Language configuration for WPML and Polylang: the texts the site owner
+	types in the settings, so they can be translated with String Translation
+	(WPML) or Strings translations (Polylang). The default texts and the
+	generated policies follow the language of the page by themselves.
+	The wildcard * stands for every key of a list: both plugins accept it
+	in sub-keys.
+-->
+<wpml-config>
+	<admin-texts>
+		<!-- Banner texts (Cookie Consent → Banner). Empty fields use the translated defaults. -->
+		<key name="custcc_settings">
+			<key name="title" />
+			<key name="message" />
+			<key name="btn_accept" />
+			<key name="btn_reject" />
+			<key name="btn_customize" />
+			<key name="btn_save" />
+			<key name="policy_label" />
+			<key name="privacy_label" />
+			<key name="preferences_label" />
+		</key>
+		<!-- Data controller (Cookie Consent → Controller): the texts, not the contacts. -->
+		<key name="custcc_controller">
+			<key name="name" />
+			<key name="address" />
+			<key name="rep" />
+			<key name="dpo_name" />
+		</key>
+		<!-- Privacy Policy answers typed by hand: retention of each activity, country of each recipient, other sources, automated decisions. -->
+		<key name="custcc_privacy">
+			<key name="activities">
+				<key name="*">
+					<key name="retention" />
+				</key>
+			</key>
+			<key name="recipients">
+				<key name="*">
+					<key name="country" />
+				</key>
+			</key>
+			<key name="sources_text" />
+			<key name="automated_text" />
+		</key>
+		<!-- Cookies classified or added by hand (Cookie Consent → Cookies): purpose and provider. -->
+		<key name="custcc_cookies">
+			<key name="rows">
+				<key name="*">
+					<key name="custom">
+						<key name="purpose" />
+						<key name="provider" />
+					</key>
+				</key>
+			</key>
+		</key>
+	</admin-texts>
+</wpml-config>

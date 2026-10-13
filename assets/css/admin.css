@@ -1,0 +1,293 @@
+/* Lobbit Cookie Consent - admin page. */
+
+.custcc-admin .custcc-heading {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+}
+
+.custcc-admin .nav-tab-wrapper {
+	margin-bottom: 16px;
+}
+
+.custcc-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: flex-end;
+	margin: 0 0 8px;
+}
+
+.custcc-filters label span {
+	display: block;
+	margin-bottom: 2px;
+	font-size: 12px;
+	color: #50575e;
+}
+
+.custcc-filters .custcc-export {
+	margin-left: auto;
+}
+
+.custcc-pill {
+	display: inline-block;
+	padding: 1px 8px;
+	font-size: 12px;
+	font-weight: 600;
+	border-radius: 10px;
+	background: #f0f0f1;
+	color: #1d2327;
+}
+
+.custcc-pill--accept_all {
+	background: #d7f0df;
+	color: #0a4b1e;
+}
+
+.custcc-pill--reject,
+.custcc-pill--withdraw {
+	background: #fbe3e4;
+	color: #7a1218;
+}
+
+.custcc-pill--custom {
+	background: #e2ecfb;
+	color: #0f3a78;
+}
+
+.custcc-columns {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+	margin-top: 24px;
+}
+
+.custcc-card {
+	flex: 1 1 320px;
+	max-width: 520px;
+	padding: 4px 16px 16px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+}
+
+.custcc-card--danger {
+	border-color: #d63638;
+}
+
+.custcc-detail th {
+	width: 220px;
+	font-weight: 600;
+}
+
+.custcc-detail td {
+	word-break: break-word;
+}
+
+.custcc-current td {
+	font-weight: 600;
+}
+
+.custcc-code {
+	max-width: 100%;
+	padding: 12px;
+	overflow-x: auto;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+}
+
+.custcc-code code {
+	padding: 0;
+	background: transparent;
+}
+
+.custcc-about {
+	margin-top: 0;
+}
+
+.custcc-about textarea {
+	resize: none;
+}
+
+.custcc-support-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.custcc-card--wide {
+	max-width: none;
+	margin: 16px 0;
+}
+
+.custcc-card--warning {
+	border-color: #dba617;
+}
+
+.custcc-pill--known {
+	background: #d7f0df;
+	color: #0a4b1e;
+}
+
+.custcc-pill--manual {
+	background: #e2ecfb;
+	color: #0f3a78;
+}
+
+.custcc-pill--unknown {
+	background: #fcefc7;
+	color: #6b4a00;
+}
+
+.custcc-cookies td {
+	vertical-align: top;
+	overflow-wrap: anywhere;
+}
+
+.custcc-cookies code {
+	background: transparent;
+	padding: 0;
+}
+
+.custcc-row--ignored td {
+	opacity: 0.6;
+}
+
+.custcc-cookies .custcc-delete {
+	color: #b32d2e;
+}
+
+.custcc-cancel {
+	margin-left: 12px;
+}
+
+.custcc-history {
+	margin: 8px 0;
+}
+
+.custcc-history summary {
+	cursor: pointer;
+}
+
+.custcc-history table {
+	margin-top: 8px;
+}
+
+/* Narrow screens: the list scrolls sideways instead of squeezing the columns. */
+@media (max-width: 782px) {
+	.custcc-cookies {
+		display: block;
+		overflow-x: auto;
+	}
+}
+
+/* Privacy Policy questions. */
+.custcc-steps {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 18px;
+	margin: 16px 0;
+	padding-left: 20px;
+}
+
+.custcc-steps a {
+	text-decoration: none;
+}
+
+.custcc-steps .custcc-steps-current {
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.custcc-step {
+	margin: 0 0 24px;
+	padding: 4px 16px 12px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+}
+
+.custcc-step[hidden] {
+	display: none;
+}
+
+.custcc-step > legend {
+	padding: 0 6px;
+	font-size: 1.2em;
+	font-weight: 600;
+}
+
+.custcc-step .custcc-card--wide {
+	background: #f6f7f7;
+}
+
+.custcc-step-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-top: 16px;
+}
+
+/* Last step, page still to create: with JavaScript the page button saves the
+   answer, so the save button goes away and a hint points to the page box. */
+.custcc-step-next-hint,
+.custcc-wizard--js .custcc-step-save-nojs {
+	display: none;
+}
+
+.custcc-wizard--js .custcc-step-next-hint {
+	display: inline;
+	font-weight: 600;
+}
+
+.custcc-checks {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 4px 16px;
+}
+
+.custcc-activity .custcc-pill {
+	margin-left: 6px;
+}
+
+.custcc-recipients input[type="text"],
+.custcc-recipients select {
+	width: 100%;
+	max-width: none;
+}
+
+@media (max-width: 782px) {
+	.custcc-recipients {
+		display: block;
+		overflow-x: auto;
+	}
+
+	.custcc-recipients td {
+		min-width: 180px;
+	}
+}
+
+/* Tools tab: import preview. */
+.custcc-import-preview {
+	max-width: 760px;
+	margin-top: 24px;
+}
+
+.custcc-import-list {
+	margin: 1em 0;
+}
+
+.custcc-import-list li {
+	padding: 10px 0;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.custcc-import-list .description {
+	margin: 4px 0 0 24px;
+}
+
+.custcc-import-list details {
+	margin: 6px 0 0 24px;
+}
