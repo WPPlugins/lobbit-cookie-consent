@@ -4,7 +4,7 @@ Tags: cookie, consent, gdpr, cookie banner, privacy policy
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.8
+Stable tag: 1.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -154,6 +154,9 @@ No. The texts are a prudent starting point. You remain responsible for your poli
 
 == Changelog ==
 
+= 1.9 =
+* Privacy Policy, "Other data" field: each line is one item and the commas inside an item are kept. Before, "type of request (windows or doors, private or company)" became two broken items. The field explains it and shows a two-line example.
+
 = 1.8 =
 * Privacy Policy: new "Other data" field for every activity (contact form, quotes, orders and the others), for the data a form asks that is not in the list, such as the city. The items are added to the data listed in the policy, can be exported and imported, and can be translated with WPML and Polylang.
 
@@ -206,6 +209,9 @@ No. The texts are a prudent starting point. You remain responsible for your poli
 * Banner, consent cookie and consent log.
 
 == Upgrade Notice ==
+
+= 1.9 =
+The "Other data" field of the Privacy Policy no longer splits an item at its commas: one line, one item.
 
 = 1.8 =
 The Privacy Policy can list data that is not in the proposed list, such as the city.

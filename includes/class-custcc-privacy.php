@@ -312,13 +312,16 @@ final class Custcc_Privacy {
 	}
 
 	/**
-	 * The other data typed by the site owner, one item per line or comma.
+	 * The other data typed by the site owner, one item per line. Commas and
+	 * semicolons belong to the item: "type of request (windows or doors,
+	 * private or company)" is one piece of data, so the line is the only
+	 * separator.
 	 *
 	 * @param string $text Text saved in the settings.
 	 * @return string[]
 	 */
 	public static function other_data( string $text ): array {
-		$items = array_map( 'trim', (array) preg_split( '/[\r\n,;]+/', $text ) );
+		$items = array_map( 'trim', (array) preg_split( '/[\r\n]+/', $text ) );
 
 		return array_values( array_unique( array_filter( $items, 'strlen' ) ) );
 	}

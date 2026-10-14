@@ -395,8 +395,8 @@ final class Custcc_Admin_Privacy {
 						</p>
 						<p>
 							<label for="custcc-other-<?php echo esc_attr( $slug ); ?>"><strong><?php esc_html_e( 'Other data', 'lobbit-cookie-consent' ); ?></strong></label><br>
-							<textarea id="custcc-other-<?php echo esc_attr( $slug ); ?>" class="large-text" rows="2" name="<?php echo esc_attr( self::name( '[activities][' . $slug . '][other]' ) ); ?>" placeholder="<?php esc_attr_e( 'For example: city, date of birth', 'lobbit-cookie-consent' ); ?>"><?php echo esc_textarea( implode( "\n", $answers['other'] ) ); ?></textarea>
-							<span class="description"><?php esc_html_e( 'Data the form asks for that is not in the list, one per line or separated by commas. It is added to the list in the policy.', 'lobbit-cookie-consent' ); ?></span>
+							<textarea id="custcc-other-<?php echo esc_attr( $slug ); ?>" class="large-text" rows="2" name="<?php echo esc_attr( self::name( '[activities][' . $slug . '][other]' ) ); ?>" placeholder="<?php esc_attr_e( "For example: city\ntype of request (windows or doors, private or company)", 'lobbit-cookie-consent' ); ?>"><?php echo esc_textarea( implode( "\n", $answers['other'] ) ); ?></textarea>
+							<span class="description"><?php esc_html_e( 'Data the form asks for that is not in the list, one per line: commas inside an item are fine. It is added to the list in the policy.', 'lobbit-cookie-consent' ); ?></span>
 						</p>
 						<p>
 							<label for="custcc-retention-<?php echo esc_attr( $slug ); ?>"><strong><?php esc_html_e( 'Kept for', 'lobbit-cookie-consent' ); ?></strong></label><br>
