@@ -216,7 +216,21 @@ final class Custcc_Privacy_Page {
 			'joint'      => __( 'it decides together with the controller how the data is used (joint controller, article 26 GDPR)', 'lobbit-cookie-consent' ),
 		);
 
-		$html = '<p>' . esc_html__( 'Inside the organization of the controller, the data is handled only by the people who need it for their work, who are bound to confidentiality. The data is not sold and is not made public, apart from the comments and the reviews you choose to publish.', 'lobbit-cookie-consent' ) . '</p>';
+		$active = Custcc_Privacy::active();
+
+		// Name only what the site lets visitors publish: comments, reviews, both or none.
+		// Whole sentences, so that each language can build them its own way.
+		if ( in_array( 'comments', $active, true ) && in_array( 'reviews', $active, true ) ) {
+			$public = __( 'Inside the organization of the controller, the data is handled only by the people who need it for their work, who are bound to confidentiality. The data is not sold and is not made public, apart from the comments and the reviews you choose to publish.', 'lobbit-cookie-consent' );
+		} elseif ( in_array( 'comments', $active, true ) ) {
+			$public = __( 'Inside the organization of the controller, the data is handled only by the people who need it for their work, who are bound to confidentiality. The data is not sold and is not made public, apart from the comments you choose to publish.', 'lobbit-cookie-consent' );
+		} elseif ( in_array( 'reviews', $active, true ) ) {
+			$public = __( 'Inside the organization of the controller, the data is handled only by the people who need it for their work, who are bound to confidentiality. The data is not sold and is not made public, apart from the reviews you choose to publish.', 'lobbit-cookie-consent' );
+		} else {
+			$public = __( 'Inside the organization of the controller, the data is handled only by the people who need it for their work, who are bound to confidentiality. The data is not sold and is not made public.', 'lobbit-cookie-consent' );
+		}
+
+		$html = '<p>' . esc_html( $public ) . '</p>';
 
 		if ( ! $all['recipients'] ) {
 			return $html . '<p>' . esc_html__( 'The data is not given to other companies, unless the law requires it, for example at the request of a public authority.', 'lobbit-cookie-consent' ) . '</p>';

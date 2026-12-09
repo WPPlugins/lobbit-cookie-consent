@@ -3,7 +3,7 @@
  * Plugin Name:       Lobbit Cookie Consent
  * Plugin URI:        https://antoniomorlino.com/lobbit-cookie-consent
  * Description:       A small cookie banner with a consent log, built around the GDPR and the Italian Garante guidelines: equal Accept and Reject buttons, no cookie wall, choices stored with the policy version, cookie scan, generated Cookie Policy and Privacy Policy.
- * Version:           1.9
+ * Version:           1.10
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            Antonio Morlino
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CUSTCC_VERSION', '1.9' );
+define( 'CUSTCC_VERSION', '1.10' );
 define( 'CUSTCC_DB_VERSION', '1' );
 define( 'CUSTCC_FILE', __FILE__ );
 define( 'CUSTCC_DIR', plugin_dir_path( __FILE__ ) );

@@ -2,9 +2,9 @@
 Contributors: lobbit
 Tags: cookie, consent, gdpr, cookie banner, privacy policy
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.9
+Stable tag: 1.10
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -154,6 +154,9 @@ No. The texts are a prudent starting point. You remain responsible for your poli
 
 == Changelog ==
 
+= 1.10 =
+* Privacy Policy, "Who receives the data": the sentence on what is made public names the comments and the reviews only when the site has them, one of them, or neither. Before it always named both, even on sites without comments or reviews.
+
 = 1.9 =
 * Privacy Policy, "Other data" field: each line is one item and the commas inside an item are kept. Before, "type of request (windows or doors, private or company)" became two broken items. The field explains it and shows a two-line example.
 
@@ -209,6 +212,9 @@ No. The texts are a prudent starting point. You remain responsible for your poli
 * Banner, consent cookie and consent log.
 
 == Upgrade Notice ==
+
+= 1.10 =
+The Privacy Policy no longer mentions comments and reviews on sites that do not have them.
 
 = 1.9 =
 The "Other data" field of the Privacy Policy no longer splits an item at its commas: one line, one item.
