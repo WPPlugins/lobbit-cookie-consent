@@ -25,6 +25,8 @@ final class Custcc_Plugin {
 		Custcc_Rest::init();
 		Custcc_Banner::init();
 		Custcc_Integrations::init();
+		Custcc_Embeds::init();
+		Custcc_Embeds::init();
 		Custcc_Scanner::init();
 		Custcc_Policy::init();
 		Custcc_Privacy_Page::init();

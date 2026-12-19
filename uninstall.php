@@ -41,3 +41,4 @@ delete_option( 'custcc_cookies' );
 delete_option( 'custcc_controller' );
 delete_option( 'custcc_privacy' );
 delete_option( 'custcc_version' );
+delete_option( 'custcc_embeds' );

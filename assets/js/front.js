@@ -11,6 +11,7 @@
  *   } );
  *   window.custcc.has( 'statistics' ); // true or false
  *   window.custcc.open();              // reopens the panel
+ *   window.custcc.allow( 'marketing' ); // allows one more category
  *
  * After a withdrawal event.detail.removed lists the categories switched off.
  */
@@ -457,6 +458,25 @@
 			// The focus goes back where it was when the panel closes.
 			opener = document.activeElement !== document.body ? document.activeElement : null;
 			show( true );
+		},
+		// Adds one category to the choice, keeping the others: the button of
+		// a blocked video. False when the banner does not offer it.
+		allow: function ( category ) {
+			var choice = readChoice();
+			var categories = choice ? choice.c.slice() : [ 'necessary' ];
+
+			if ( category === 'necessary' || config.categories.indexOf( category ) === -1 ) {
+				return false;
+			}
+
+			if ( categories.indexOf( category ) === -1 ) {
+				categories.push( category );
+			}
+
+			source = 'embed';
+			decide( 'custom', categories );
+
+			return true;
 		}
 	};
 

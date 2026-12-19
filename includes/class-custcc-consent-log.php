@@ -13,7 +13,7 @@ defined( 'ABSPATH' ) || exit;
 final class Custcc_Consent_Log {
 
 	const ACTIONS = array( 'accept_all', 'reject', 'custom', 'withdraw' );
-	const SOURCES = array( 'banner', 'close_button', 'preferences' );
+	const SOURCES = array( 'banner', 'close_button', 'preferences', 'embed' );
 
 	/**
 	 * Full table name, with the site prefix.
@@ -85,6 +85,7 @@ final class Custcc_Consent_Log {
 			'banner'       => __( 'Banner', 'lobbit-cookie-consent' ),
 			'close_button' => __( 'Close button (X)', 'lobbit-cookie-consent' ),
 			'preferences'  => __( 'Preferences panel', 'lobbit-cookie-consent' ),
+			'embed'        => __( 'Blocked video or content', 'lobbit-cookie-consent' ),
 		);
 	}
 

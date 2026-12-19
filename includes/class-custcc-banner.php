@@ -145,7 +145,7 @@ final class Custcc_Banner {
 		$css .= '--custcc-fab-offset:' . absint( Custcc_Settings::get( 'icon_offset' ) ) . 'px;';
 		$css .= '--custcc-fab-offset-mobile:' . absint( Custcc_Settings::get( 'icon_offset_mob' ) ) . 'px;';
 
-		return '.custcc,.custcc-fab{' . $css . '}';
+		return '.custcc,.custcc-fab,.custcc-embed{' . $css . '}';
 	}
 
 	/**

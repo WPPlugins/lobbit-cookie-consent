@@ -34,6 +34,7 @@ final class Custcc_Page_Cache {
 		Custcc_Privacy::OPTION,
 		'custcc_version',
 		'custcc_db_version',
+		Custcc_Embeds::OPTION,
 	);
 
 	/**

@@ -4,7 +4,7 @@ Tags: cookie, consent, gdpr, cookie banner, privacy policy
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.10
+Stable tag: 1.11
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,6 +36,7 @@ Lobbit Cookie Consent is a cookie banner with a consent log, built around the GD
 * Meta Pixel, loaded only after consent to marketing.
 * Custom scripts by category, inert in the page until consent.
 * The `data-custcc-category` attribute keeps any other script blocked until consent.
+* Videos and other embedded content of known services (YouTube, Vimeo...) are blocked until consent, with a box of the same size and a button to allow them; they appear without reloading, also on themes that load pages with AJAX.
 
 **Cookie scan and Cookie Policy**
 
@@ -104,6 +105,10 @@ Moving from another site with this plugin? Import its export file from the Tools
 
 It blocks the services connected in the Integrations tab, the custom scripts entered there and every script marked with the `data-custcc-category` attribute. Scripts added by other plugins must be marked, or their handle added with the `custcc_blocked_handles` filter.
 
+= Does it block YouTube and Vimeo videos? =
+
+Yes. The iframes of the known services of the catalog (YouTube, Vimeo and the others) in the content, in the widgets and in the embed blocks load nothing before consent: a box of the same size takes their place, with a button that allows their category. The video appears without reloading the page, also on themes that load pages with AJAX. The blocking can be switched off in the Integrations tab, and the `custcc_block_embed` filter lets a single iframe through.
+
 = My site only uses technical cookies. Do I need the banner? =
 
 No. Turn the banner off in the settings and keep the Cookie Policy page.
@@ -153,6 +158,10 @@ No. The texts are a prudent starting point. You remain responsible for your poli
 10. The generated Cookie Policy page.
 
 == Changelog ==
+
+= 1.11 =
+* Videos and other embedded content of known services (YouTube, Vimeo and the others of the catalog) are blocked until consent: a box of the same size explains which cookies they use and offers to allow them. The video appears at once, without reloading, and goes back behind the box when consent is withdrawn. Works with themes that load pages with AJAX. Can be switched off in the Integrations tab.
+* The links of the banner stay readable with themes that add a text shadow or a gradient underline to every link.
 
 = 1.10 =
 * Privacy Policy, "Who receives the data": the sentence on what is made public names the comments and the reviews only when the site has them, one of them, or neither. Before it always named both, even on sites without comments or reviews.
@@ -212,6 +221,9 @@ No. The texts are a prudent starting point. You remain responsible for your poli
 * Banner, consent cookie and consent log.
 
 == Upgrade Notice ==
+
+= 1.11 =
+YouTube and Vimeo videos no longer set cookies before consent: a box with a button takes their place until the visitor allows them.
 
 = 1.10 =
 The Privacy Policy no longer mentions comments and reviews on sites that do not have them.

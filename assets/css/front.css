@@ -88,6 +88,30 @@
 	text-underline-offset: 2px;
 }
 
+/*
+ * Some themes decorate every link of a paragraph or a list ("p a, li a")
+ * with a text shadow and a gradient as underline (Pixelgrade Timber): on the
+ * colors of the banner the text becomes unreadable. Two classes win over
+ * those selectors without !important.
+ */
+.custcc .custcc-link,
+.custcc .custcc-link:hover,
+.custcc .custcc-link:focus,
+.custcc .custcc-link:active,
+.custcc-embed .custcc-embed-link,
+.custcc-embed .custcc-embed-link:hover,
+.custcc-embed .custcc-embed-link:focus,
+.custcc-embed .custcc-embed-link:active {
+	background-image: none;
+	text-shadow: none;
+}
+
+.custcc *,
+.custcc-embed *,
+#custcc-fab {
+	text-shadow: none;
+}
+
 .custcc .custcc-x {
 	position: absolute;
 	top: 10px;
@@ -346,4 +370,102 @@
 /* Cookie Policy and Privacy Policy links, side by side. */
 .custcc .custcc-link + .custcc-link {
 	margin-left: 0.6em;
+}
+
+/*
+ * Placeholder of a blocked video or other embedded content. It takes the
+ * size of the iframe: --custcc-embed-ratio and --custcc-embed-width come from
+ * the attributes of the iframe, the colors from the banner (only read here).
+ * Every element is a span: the iframe can sit inside a paragraph.
+ */
+.custcc-embed {
+	position: relative;
+	box-sizing: border-box;
+	display: block;
+	width: var(--custcc-embed-width, 100%);
+	max-width: 100%;
+	height: var(--custcc-embed-height, auto);
+	aspect-ratio: var(--custcc-embed-ratio, 16 / 9);
+	margin: 0;
+	overflow: auto;
+	color: var(--custcc-text, #f5f6f8);
+	background: var(--custcc-bg, #14181f);
+	border-radius: 8px;
+}
+
+.custcc-embed template {
+	display: none;
+}
+
+.custcc-embed .custcc-embed-box {
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	min-height: 100%;
+	padding: 20px;
+	font-size: 15px;
+	line-height: 1.5;
+	text-align: center;
+}
+
+.custcc-embed .custcc-embed-text {
+	display: block;
+	max-width: 36em;
+}
+
+.custcc-embed .custcc-embed-btn {
+	display: inline-block;
+	width: auto;
+	min-width: 0;
+	min-height: 40px;
+	margin: 0;
+	padding: 8px 16px;
+	color: var(--custcc-button-text, #14181f);
+	font-family: inherit;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.3;
+	letter-spacing: 0;
+	text-align: center;
+	text-decoration: none;
+	text-transform: none;
+	white-space: normal;
+	background: var(--custcc-button, #f5f6f8);
+	border: 1px solid var(--custcc-button, #f5f6f8);
+	border-radius: 8px;
+	box-shadow: none;
+	cursor: pointer;
+}
+
+.custcc-embed .custcc-embed-btn:hover,
+.custcc-embed .custcc-embed-btn:focus {
+	color: var(--custcc-button-text, #14181f);
+	background: var(--custcc-button, #f5f6f8);
+	opacity: 0.88;
+}
+
+.custcc-embed .custcc-embed-link,
+.custcc-embed .custcc-embed-link:hover,
+.custcc-embed .custcc-embed-link:focus {
+	color: inherit;
+	font-size: 13px;
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+.custcc-embed .custcc-embed-btn:focus-visible,
+.custcc-embed .custcc-embed-link:focus-visible {
+	outline: 2px solid var(--custcc-text, #f5f6f8);
+	outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+	.custcc-embed .custcc-embed-box {
+		gap: 8px;
+		padding: 12px;
+		font-size: 14px;
+	}
 }

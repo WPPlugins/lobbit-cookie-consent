@@ -84,6 +84,7 @@ final class Custcc_Settings {
 			'google_mode'      => 'basic',
 			'ga4_signals'      => false,
 			'ads_personalized' => false,
+			'block_embeds'     => true,
 		);
 
 		foreach ( self::OPTIONAL_CATEGORIES as $category ) {
@@ -334,6 +335,20 @@ final class Custcc_Settings {
 			}
 		}
 
+		// Videos and other content kept blocked in the pages: the banner has
+		// to offer their category, or the visitor could never see them.
+		if ( ! empty( $settings['block_embeds'] ) ) {
+			$services = Custcc_Catalog::services();
+
+			foreach ( Custcc_Embeds::seen() as $service => $category ) {
+				$label = (string) ( $services[ $service ]['label'] ?? $service );
+
+				if ( isset( $reasons[ $category ] ) && ! in_array( $label, $reasons[ $category ], true ) ) {
+					$reasons[ $category ][] = $label;
+				}
+			}
+		}
+
 		/** This filter is documented in includes/class-custcc-integrations.php */
 		$handles = apply_filters( 'custcc_blocked_handles', array() );
 
@@ -535,6 +550,7 @@ final class Custcc_Settings {
 			$clean['google_mode']      = in_array( $input['google_mode'] ?? '', self::GOOGLE_MODES, true ) ? $input['google_mode'] : 'basic';
 			$clean['ga4_signals']      = ! empty( $input['ga4_signals'] );
 			$clean['ads_personalized'] = ! empty( $input['ads_personalized'] );
+			$clean['block_embeds']     = ! empty( $input['block_embeds'] );
 
 			foreach ( self::OPTIONAL_CATEGORIES as $category ) {
 				$clean[ 'clear_' . $category ] = self::sanitize_cookie_names( (string) ( $input[ 'clear_' . $category ] ?? '' ) );

@@ -7,6 +7,12 @@
  *   <script type="text/plain" data-custcc-category="statistics" data-src="https://example.com/tracker.js"></script>
  *   <script type="text/plain" data-custcc-category="marketing">inline code</script>
  *
+ * Videos and other iframes of known services are printed by PHP inside a
+ * placeholder (span.custcc-embed with a <template>): they appear when their
+ * category is allowed and go back behind the placeholder when it is
+ * withdrawn. Content added later (themes that load pages with AJAX) is
+ * handled too.
+ *
  * Google services follow Consent Mode v2. In basic mode nothing is downloaded
  * from Google before consent; in advanced mode the library is loaded at once
  * with everything denied and Google receives cookieless pings.
@@ -173,6 +179,92 @@
 		} );
 	}
 
+	var EMBED = 'span.custcc-embed[data-custcc-embed-category]';
+	var BLOCKED = 'script[type="text/plain"][data-custcc-category], template[data-custcc-category], ' + EMBED;
+
+	// Embeds on show: the placeholder taken away and the nodes put in its
+	// place, to swap them back if consent is withdrawn.
+	var shown = [];
+
+	function within( scope, selector ) {
+		var nodes = Array.prototype.slice.call( scope.querySelectorAll( selector ) );
+
+		if ( scope.matches && scope.matches( selector ) ) {
+			nodes.unshift( scope );
+		}
+
+		return nodes;
+	}
+
+	// Video players of themes and plugins (Jetpack, FitVids) size the
+	// iframes on resize: one event lets them see the new ones.
+	function resized() {
+		window.dispatchEvent( new Event( 'resize' ) );
+	}
+
+	function showEmbeds( categories, scope ) {
+		var changed = false;
+
+		within( scope || document, EMBED ).forEach( function ( placeholder ) {
+			var category = placeholder.getAttribute( 'data-custcc-embed-category' );
+			var template = placeholder.querySelector( 'template[data-custcc-embed]' );
+
+			if ( categories.indexOf( category ) === -1 || ! template || ! placeholder.parentNode ) {
+				return;
+			}
+
+			var focused = placeholder.contains( document.activeElement );
+			var content = template.content.cloneNode( true );
+			var nodes = Array.prototype.slice.call( content.childNodes );
+
+			placeholder.parentNode.replaceChild( content, placeholder );
+			shown.push( { placeholder: placeholder, nodes: nodes, category: category } );
+			changed = true;
+
+			// The button just pressed is gone: the focus goes to the video.
+			if ( focused ) {
+				nodes.some( function ( node ) {
+					var frame = node.nodeType === 1 ? ( node.matches( 'iframe' ) ? node : node.querySelector( 'iframe' ) ) : null;
+
+					if ( frame ) {
+						frame.focus();
+					}
+
+					return !! frame;
+				} );
+			}
+		} );
+
+		if ( changed ) {
+			resized();
+		}
+	}
+
+	// Taking the iframe out of the page stops it at once: no reload needed.
+	function hideEmbeds( categories ) {
+		shown = shown.filter( function ( entry ) {
+			var attached = entry.nodes.filter( function ( node ) {
+				return document.documentElement.contains( node );
+			} );
+
+			// Gone with a page loaded by the theme: nothing to swap back.
+			if ( ! attached.length ) {
+				return false;
+			}
+
+			if ( categories.indexOf( entry.category ) !== -1 ) {
+				return true;
+			}
+
+			attached[ 0 ].parentNode.insertBefore( entry.placeholder, attached[ 0 ] );
+			attached.forEach( function ( node ) {
+				node.parentNode.removeChild( node );
+			} );
+
+			return false;
+		} );
+	}
+
 	// Brings every service in line with the allowed categories. Without a
 	// choice (first visit) nothing is allowed.
 	function apply( categories, decided ) {
@@ -223,6 +315,60 @@
 		}
 
 		release( categories );
+		hideEmbeds( categories );
+		showEmbeds( categories );
+	}
+
+	// The categories allowed now, for the content that arrives later.
+	function allowed() {
+		var choice = api.get();
+
+		return choice ? choice.c : [];
+	}
+
+	// The button of a placeholder allows its category; when the banner does
+	// not offer it (an old cached page), the panel opens instead.
+	document.addEventListener( 'click', function ( event ) {
+		var button = event.target.closest ? event.target.closest( '[data-custcc-allow]' ) : null;
+
+		if ( ! button ) {
+			return;
+		}
+
+		event.preventDefault();
+
+		if ( ! api.allow || ! api.allow( button.getAttribute( 'data-custcc-allow' ) ) ) {
+			api.open();
+		}
+	} );
+
+	// Themes that load the next page with AJAX (djax, Barba, Swup...) add
+	// the new content after this script ran: blocked scripts and embeds in
+	// it follow the choice already made.
+	if ( window.MutationObserver ) {
+		var pending = false;
+
+		new MutationObserver( function ( mutations ) {
+			var found = mutations.some( function ( mutation ) {
+				return Array.prototype.some.call( mutation.addedNodes, function ( node ) {
+					return node.nodeType === 1 && ( node.matches( BLOCKED ) || !! node.querySelector( BLOCKED ) );
+				} );
+			} );
+
+			if ( ! found || pending ) {
+				return;
+			}
+
+			pending = true;
+
+			window.setTimeout( function () {
+				var categories = allowed();
+
+				pending = false;
+				release( categories );
+				showEmbeds( categories );
+			}, 0 );
+		} ).observe( document.documentElement, { childList: true, subtree: true } );
 	}
 
 	if ( google ) {

@@ -808,6 +808,20 @@ final class Custcc_Admin {
 				</tr>
 			</table>
 
+			<h2><?php esc_html_e( 'Videos and embedded content', 'lobbit-cookie-consent' ); ?></h2>
+			<table class="form-table" role="presentation">
+				<tr>
+					<th scope="row"><?php esc_html_e( 'Automatic blocking', 'lobbit-cookie-consent' ); ?></th>
+					<td>
+						<label>
+							<input type="checkbox" name="<?php echo esc_attr( self::name( 'block_embeds' ) ); ?>" value="1" <?php checked( $settings['block_embeds'] ); ?>>
+							<?php esc_html_e( 'Block the videos and the other embedded content of known services until consent', 'lobbit-cookie-consent' ); ?>
+						</label>
+						<p class="description"><?php esc_html_e( 'YouTube, Vimeo and the other services of the catalog embedded in the pages, in the widgets or with the embed blocks. In their place the visitor sees a box of the same size that explains which cookies they use, with a button to allow them; the content appears at once, without reloading the page. On by default: switch it off only if another tool already blocks these embeds.', 'lobbit-cookie-consent' ); ?></p>
+					</td>
+				</tr>
+			</table>
+
 			<h2><?php esc_html_e( 'Custom scripts', 'lobbit-cookie-consent' ); ?></h2>
 			<p><?php esc_html_e( 'Paste here the code of any other service, with its script tags. It stays inert in the page and runs only after consent to its category.', 'lobbit-cookie-consent' ); ?></p>
 			<?php if ( ! $can_script ) : ?>
